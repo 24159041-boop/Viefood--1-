@@ -1397,3 +1397,35 @@ body.dark-mode .footer {
 .logout-btn {
     margin-right: 0 !important;
 }
+.auth-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.auth-link,
+.auth-register {
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.auth-link {
+    color: #ff5e14;
+    border: 1px solid #ff5e14;
+}
+
+.auth-link:hover {
+    background: #fff1e9;
+}
+
+.auth-register {
+    background: #ff5e14;
+    color: white;
+}
+
+.auth-register:hover {
+    background: #e64d0b;
+}
