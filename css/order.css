@@ -1,0 +1,835 @@
+.order-hero {
+    background: linear-gradient(135deg, #ff5e14, #f8b12f);
+    color: white;
+    padding: 70px 0;
+    text-align: center;
+}
+
+.order-hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.order-hero p {
+    font-size: 18px;
+}
+
+.order-page {
+    padding: 50px 20px;
+}
+
+.invite-box,
+.order-form-box,
+.order-list-box {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.invite-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.invite-title h2,
+.order-form-box h2,
+.order-list-box h2 {
+    color: #ff5e14;
+    margin-bottom: 10px;
+}
+
+.invite-title p {
+    color: #666;
+}
+
+#copyInviteBtn {
+    border: none;
+    background: #1a1a1a;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#copyInviteBtn:hover {
+    background: #ff5e14;
+}
+
+.invite-link-box input {
+    width: 100%;
+    margin: 20px 0;
+    padding: 13px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.invite-member-form {
+    display: flex;
+    gap: 10px;
+}
+
+.invite-member-form input {
+    flex: 1;
+    padding: 13px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.invite-member-form button {
+    border: none;
+    background: #ff5e14;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.member-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.member-list li {
+    background: #fff3ec;
+    color: #ff5e14;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 0.7fr;
+    gap: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #ff5e14;
+}
+
+.form-group small {
+    display: block;
+    color: red;
+    margin-top: 6px;
+    min-height: 18px;
+}
+
+.btn-add,
+.btn-checkout,
+.btn-clear {
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 10px;
+}
+
+.btn-add {
+    margin-top: 20px;
+    background: #ff5e14;
+    color: white;
+    padding: 14px 25px;
+}
+
+.btn-add:hover {
+    background: #1a1a1a;
+}
+
+.order-list-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-clear {
+    background: #eee;
+    color: #333;
+    padding: 10px 15px;
+}
+
+.btn-clear:hover {
+    background: #ff5e14;
+    color: white;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    border-bottom: 1px solid #eee;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background: #1a1a1a;
+    color: white;
+}
+
+td button {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.order-summary {
+    margin-top: 25px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.order-summary p {
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.order-summary span {
+    color: #ff5e14;
+}
+
+.member-pay-box {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.member-pay-box h3 {
+    color: #ff5e14;
+    margin-bottom: 15px;
+}
+
+.member-pay-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.member-pay-table th,
+.member-pay-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+.member-pay-table th {
+    background: #ff5e14;
+    color: white;
+}
+
+.member-pay-table td:last-child {
+    color: #ff5e14;
+    font-weight: 700;
+}
+
+.btn-checkout {
+    display: inline-block;
+    margin-top: 20px;
+    background: #1a1a1a;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+}
+
+.btn-checkout:hover {
+    background: #ff5e14;
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .order-list-title,
+    .invite-title,
+    .invite-member-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .order-hero h1 {
+        font-size: 32px;
+    }
+}
+.success-popup{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.5);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.success-popup.show{
+    display:flex;
+}
+
+.success-box{
+    background:white;
+    width:420px;
+    max-width:90%;
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    animation:popup .4s ease;
+}
+
+.success-box i{
+    font-size:70px;
+    color:#28a745;
+    margin-bottom:15px;
+}
+
+.success-box h2{
+    color:#ff5e14;
+    margin-bottom:10px;
+}
+
+.success-box p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.success-box button{
+    border:none;
+    background:#ff5e14;
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:700;
+}
+
+@keyframes popup{
+    from{
+        transform:scale(.7);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+.theme-btn{
+    border:none;
+    background:#ff5e14;
+    color:white;
+
+    width:45px;
+    height:45px;
+
+    border-radius:50%;
+    cursor:pointer;
+
+    font-size:20px;
+    transition:.3s;
+}
+
+.theme-btn:hover{
+    transform:rotate(20deg);
+}
+
+body.dark-mode{
+    background:#1e1e1e;
+    color:white;
+}
+body.dark-mode .invite-box,
+body.dark-mode .order-form-box,
+body.dark-mode .order-list-box,
+body.dark-mode .order-summary{
+    background:#2d2d2d;
+    color:white;
+}
+
+body.dark-mode input,
+body.dark-mode select{
+    background:#444;
+    color:white;
+    border:1px solid #666;
+}
+
+body.dark-mode table{
+    color:white;
+}
+
+body.dark-mode th{
+    background:#111;
+}
+
+body.dark-mode td{
+    border-color:#555;
+}
+.nav-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.theme-btn{
+    border:none;
+    background:#ff6b35;
+    color:white;
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:20px;
+}
+
+/* =========================================
+   VIEFOOD - ORDER PAGE REDESIGN
+   ĐỒNG BỘ VỚI TRANG MENU
+========================================= */
+
+/* 1. FONT CHỮ CHUNG */
+
+body,
+button,
+input,
+select,
+textarea {
+    font-family: 'Poppins', sans-serif;
+}
+
+.order-page {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+/* 2. BANNER */
+
+.order-hero {
+    background: linear-gradient(135deg, #ff5e14, #ff8b45);
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.order-hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.order-hero p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* 3. CÁC KHUNG NỘI DUNG */
+
+.invite-box,
+.order-form-box,
+.order-list-box {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 28px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.05);
+    transition: .3s ease;
+}
+
+.invite-box:hover,
+.order-form-box:hover,
+.order-list-box:hover {
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.invite-title h2,
+.order-form-box h2,
+.order-list-box h2 {
+    color: #ff5e14;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+/* 4. INPUT */
+
+.invite-link-box input,
+.invite-member-form input,
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 16px;
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    font-size: 14px;
+    outline: none;
+    transition: .25s;
+}
+
+.invite-link-box input:focus,
+.invite-member-form input:focus,
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #ff5e14;
+    box-shadow: 0 0 0 3px rgba(255,94,20,.1);
+}
+
+/* 5. NÚT CHỨC NĂNG */
+
+#copyInviteBtn,
+.invite-member-form button,
+.btn-add,
+.btn-checkout,
+.btn-clear {
+    border: none;
+    border-radius: 999px;
+    padding: 13px 23px;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+#copyInviteBtn,
+.btn-checkout {
+    background: #1a1a1a;
+    color: white;
+}
+
+.invite-member-form button,
+.btn-add {
+    background: #ff5e14;
+    color: white;
+}
+
+.btn-clear {
+    background: #fff0e8;
+    color: #ff5e14;
+}
+
+#copyInviteBtn:hover,
+.btn-checkout:hover {
+    background: #ff5e14;
+    transform: translateY(-2px);
+}
+
+.invite-member-form button:hover,
+.btn-add:hover {
+    background: #e94d08;
+    transform: translateY(-2px);
+}
+
+.btn-clear:hover {
+    background: #ff5e14;
+    color: white;
+}
+
+/* 6. THÀNH VIÊN */
+
+.member-list li {
+    background: #fff3ec;
+    color: #ff5e14;
+    border: 1px solid #ffd9c6;
+    border-radius: 999px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* 7. FORM ĐẶT MÓN */
+
+.form-row {
+    gap: 18px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #333;
+}
+
+.form-group small {
+    font-size: 12px;
+}
+
+/* 8. BẢNG ĐƠN NHÓM */
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+table {
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #1a1a1a;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 16px 12px;
+}
+
+td {
+    padding: 15px 12px;
+    font-size: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover td {
+    background: #fffaf7;
+}
+
+td button {
+    border-radius: 999px;
+    transition: .25s;
+}
+
+td button:hover {
+    background: #b91c1c;
+    transform: scale(1.05);
+}
+
+/* 9. TỔNG KẾT ĐƠN */
+
+.order-summary {
+    background: #fff7f1;
+    border: 1px solid #ffe0ce;
+    border-radius: 16px;
+    padding: 22px;
+}
+
+.order-summary p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.order-summary span {
+    color: #ff5e14;
+    font-weight: 800;
+}
+
+/* 10. BẢNG THANH TOÁN THÀNH VIÊN */
+
+.member-pay-box h3 {
+    color: #ff5e14;
+    font-weight: 800;
+}
+
+.member-pay-table {
+    border-radius: 12px;
+}
+
+.member-pay-table th {
+    background: #ff5e14;
+}
+
+.member-pay-table td:last-child {
+    color: #ff5e14;
+    font-weight: 800;
+}
+
+/* 11. POPUP THÀNH CÔNG */
+
+.success-box {
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.15);
+}
+
+.success-box h2 {
+    font-weight: 800;
+}
+
+.success-box button {
+    border-radius: 999px;
+    transition: .3s;
+}
+
+.success-box button:hover {
+    background: #e94d08;
+    transform: translateY(-2px);
+}
+
+/* 12. DARK MODE */
+
+body.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+body.dark-mode .invite-box,
+body.dark-mode .order-form-box,
+body.dark-mode .order-list-box {
+    background: #1e1e1e;
+    border-color: #333;
+    color: white;
+}
+
+body.dark-mode .invite-title p,
+body.dark-mode .form-group label {
+    color: #ddd;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background: #2b2b2b;
+    color: white;
+    border-color: #444;
+}
+
+body.dark-mode th {
+    background: #111;
+}
+
+body.dark-mode td {
+    border-color: #444;
+    color: #eee;
+}
+
+body.dark-mode tr:hover td {
+    background: #292929;
+}
+
+body.dark-mode .order-summary {
+    background: #29211d;
+    border-color: #493226;
+}
+
+body.dark-mode .member-list li {
+    background: #35241c;
+    border-color: #60402e;
+    color: #ff9b6b;
+}
+
+body.dark-mode .success-box {
+    background: #252525;
+    color: white;
+}
+
+/* 13. TABLET */
+
+@media (max-width: 900px) {
+    .order-page {
+        padding: 35px 16px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* 14. MOBILE */
+
+@media (max-width: 600px) {
+    .order-hero {
+        padding: 60px 15px;
+    }
+
+    .order-hero h1 {
+        font-size: 30px;
+    }
+
+    .order-hero p {
+        font-size: 14px;
+    }
+
+    .order-page {
+        padding: 25px 12px;
+    }
+
+    .invite-box,
+    .order-form-box,
+    .order-list-box {
+        padding: 20px 15px;
+        border-radius: 15px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .invite-title,
+    .invite-member-form,
+    .order-list-title {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #copyInviteBtn,
+    .invite-member-form button {
+        width: 100%;
+    }
+
+    .btn-add,
+    .btn-checkout {
+        width: 100%;
+        text-align: center;
+    }
+
+    .order-summary {
+        padding: 16px;
+    }
+}
+
+/* =========================================
+   VIEFOOD - BUTTON INTERACTIONS
+========================================= */
+
+.btn-add,
+.btn-checkout,
+#copyInviteBtn,
+.invite-member-form button {
+    transition: all 0.3s ease;
+}
+
+.btn-add:hover,
+.btn-checkout:hover,
+#copyInviteBtn:hover,
+.invite-member-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 94, 20, 0.2);
+}
+
+.btn-add:active,
+.btn-checkout:active,
+#copyInviteBtn:active {
+    transform: scale(0.96);
+}

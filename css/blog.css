@@ -1,0 +1,1303 @@
+
+/* =========================================
+   VIEFOOD - BLOG PAGE
+   Modern Food Blog Design
+========================================= */
+
+
+/* =========================================
+   1. BLOG HERO
+========================================= */
+
+.blog-hero {
+    position: relative;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.48),
+            rgba(0, 0, 0, 0.58)
+        ),
+        url("../assets/images/vietnam-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 120px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.blog-hero h1 {
+    font-size: 55px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.blog-hero span {
+    color: #ff5e14;
+}
+
+.blog-hero p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #f1f1f1;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   2. BLOG MAIN
+========================================= */
+
+.blog-main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 65px 20px;
+}
+
+
+/* =========================================
+   3. BLOG HEADING
+========================================= */
+
+.blog-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.blog-subtitle {
+    display: inline-block;
+    color: #ff5e14;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.blog-heading h2 {
+    color: #222;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.blog-heading p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   4. BLOG SEARCH
+========================================= */
+
+.blog-search {
+    width: 100%;
+    max-width: 650px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 30px auto 22px;
+    padding: 0 18px;
+
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.blog-search span {
+    color: #ff5e14;
+    font-size: 25px;
+}
+
+.blog-search input {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 14px;
+    color: #333;
+}
+
+
+/* =========================================
+   5. BLOG FILTERS
+========================================= */
+
+.blog-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin: 25px 0 35px;
+}
+
+.blog-filter-btn {
+    padding: 10px 20px;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 25px;
+
+    background: #fff;
+    color: #555;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.blog-filter-btn:hover,
+.blog-filter-btn.active {
+    background: #ff5e14;
+    border-color: #ff5e14;
+    color: #fff;
+}
+
+
+/* =========================================
+   6. BLOG GRID
+   2 CARD TRÊN MỘT HÀNG
+========================================= */
+
+.blog-grid {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+}
+
+
+/* =========================================
+   7. BLOG CARD
+   KHUNG HÌNH VUÔNG
+========================================= */
+
+.blog-card {
+    width: 100%;
+    min-width: 0;
+
+    aspect-ratio: 1 / 1;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.13);
+}
+
+
+/* =========================================
+   8. BLOG IMAGE
+========================================= */
+
+.blog-image {
+    position: relative;
+
+    width: 100%;
+    height: 58%;
+
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.blog-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.blog-card:hover .blog-image img {
+    transform: scale(1.07);
+}
+
+
+/* =========================================
+   9. BLOG CATEGORY
+========================================= */
+
+.blog-category {
+    position: absolute;
+
+    top: 16px;
+    left: 16px;
+
+    max-width: calc(100% - 32px);
+
+    padding: 8px 14px;
+
+    background: #ff5e14;
+    color: #fff;
+
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================
+   10. BLOG CONTENT
+========================================= */
+
+.blog-content {
+    width: 100%;
+    height: 42%;
+    min-height: 0;
+
+    padding: 18px 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.blog-content h3 {
+    width: 100%;
+
+    color: #222;
+
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 0 0 7px;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+}
+
+.blog-content p {
+    width: 100%;
+
+    color: #777;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    margin: 0 0 8px;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   11. READ MORE BUTTON
+========================================= */
+
+.blog-content button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    margin-top: auto;
+    padding: 8px 0;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+    color: #ff5e14;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: color 0.3s ease,
+                gap 0.3s ease;
+}
+
+.blog-content button:hover {
+    color: #e94d08;
+    gap: 15px;
+}
+
+
+/* =========================================
+   12. BLOG EMPTY
+========================================= */
+
+.blog-empty {
+    text-align: center;
+    padding: 40px 15px;
+    color: #777;
+}
+
+.blog-empty h3 {
+    color: #333;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.blog-empty[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   13. BLOG MODAL
+========================================= */
+
+.blog-modal {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 25px 15px;
+
+    background: rgba(0, 0, 0, 0.72);
+
+    z-index: 9999;
+
+    overflow-y: auto;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.blog-modal-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 750px;
+
+    max-height: 88vh;
+    overflow-y: auto;
+
+    margin: auto;
+    padding: 40px;
+
+    background: #fff;
+    border-radius: 20px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+
+    line-height: 1.8;
+}
+
+.blog-modal-content h2 {
+    color: #ff5e14;
+
+    font-size: 27px;
+    font-weight: 800;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   14. CLOSE BUTTON
+========================================= */
+
+#closeModal {
+    position: sticky;
+    top: 0;
+
+    float: right;
+
+    margin-top: -5px;
+    margin-right: -5px;
+
+    color: #555;
+
+    font-size: 32px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: color 0.3s ease;
+
+    z-index: 10;
+}
+
+#closeModal:hover {
+    color: #ff5e14;
+}
+
+
+/* =========================================
+   15. MODAL TEXT
+========================================= */
+
+#modalText {
+    color: #555;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    white-space: pre-line;
+}
+
+
+/* =========================================
+   16. TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    .blog-hero {
+        padding: 100px 20px;
+    }
+
+    .blog-hero h1 {
+        font-size: 45px;
+    }
+
+    .blog-grid {
+        gap: 22px;
+    }
+
+    .blog-content {
+        padding: 15px 16px;
+    }
+
+    .blog-content h3 {
+        font-size: 18px;
+    }
+
+    .blog-content p {
+        font-size: 12px;
+    }
+
+    .blog-category {
+        top: 12px;
+        left: 12px;
+        font-size: 11px;
+    }
+}
+
+
+/* =========================================
+   17. MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .blog-hero {
+        padding: 80px 18px;
+    }
+
+    .blog-hero h1 {
+        font-size: 36px;
+    }
+
+    .blog-hero p {
+        font-size: 14px;
+    }
+
+    .blog-main {
+        padding: 40px 14px;
+    }
+
+    .blog-heading h2 {
+        font-size: 26px;
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .blog-card {
+        border-radius: 14px;
+    }
+
+    .blog-image {
+        height: 50%;
+    }
+
+    .blog-content {
+        height: 50%;
+        padding: 10px;
+    }
+
+    .blog-content h3 {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .blog-content p {
+        font-size: 11px;
+        line-height: 1.45;
+        margin: 3px 0;
+    }
+
+    .blog-content button {
+        font-size: 11px;
+        gap: 5px;
+        padding: 4px 0;
+    }
+
+    .blog-category {
+        top: 7px;
+        left: 7px;
+
+        max-width: calc(100% - 14px);
+
+        padding: 5px 8px;
+        font-size: 9px;
+    }
+
+    .blog-modal-content {
+        padding: 28px 20px;
+        max-height: 88vh;
+    }
+
+    .blog-modal-content h2 {
+        font-size: 23px;
+    }
+
+    #modalText {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   18. SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .blog-hero {
+        padding: 65px 15px;
+    }
+
+    .blog-hero h1 {
+        font-size: 29px;
+    }
+
+    .blog-hero p {
+        font-size: 13px;
+    }
+
+    .blog-main {
+        padding: 30px 10px;
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .blog-card {
+        border-radius: 12px;
+    }
+
+    .blog-image {
+        height: 47%;
+    }
+
+    .blog-content {
+        height: 53%;
+        padding: 8px;
+    }
+
+    .blog-content h3 {
+        font-size: 12px;
+    }
+
+    .blog-content p {
+        font-size: 10px;
+    }
+
+    .blog-content button {
+        font-size: 10px;
+    }
+
+    .blog-category {
+        font-size: 8px;
+        padding: 4px 7px;
+    }
+
+    .blog-filters {
+        gap: 7px;
+    }
+
+    .blog-filter-btn {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    .blog-modal-content {
+        padding: 25px 15px;
+        border-radius: 15px;
+    }
+
+    .blog-modal-content h2 {
+        font-size: 20px;
+    }
+
+    #modalText {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   VIEFOOD - BLOG CHI TIẾT MÓN ĂN
+========================================= */
+
+.blog-detail {
+    width: 100%;
+    color: #444;
+    line-height: 1.8;
+}
+
+.blog-detail h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ff5e14;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.blog-detail h3 i {
+    color: #ff5e14;
+    font-size: 18px;
+}
+
+.blog-detail p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #555;
+    text-align: justify;
+    white-space: normal;
+}
+
+.blog-detail-intro,
+.blog-detail-section,
+.blog-detail-address {
+    padding: 20px;
+    margin-bottom: 18px;
+    background: #fffaf6;
+    border-radius: 12px;
+    border-left: 4px solid #ff5e14;
+}
+
+.blog-detail-address {
+    background: #fff3e9;
+    border-left-color: #e58b35;
+}
+
+.blog-detail-section {
+    background: #ffffff;
+    border: 1px solid #f0e5dc;
+    border-left: 4px solid #ffb36b;
+}
+
+.blog-detail-section:last-child {
+    margin-bottom: 0;
+}
+
+.blog-detail h3 {
+    margin-top: 0;
+}
+
+@media (max-width: 768px) {
+    .blog-detail h3 {
+        font-size: 17px;
+    }
+
+    .blog-detail p {
+        font-size: 14px;
+    }
+
+    .blog-detail-intro,
+    .blog-detail-section,
+    .blog-detail-address {
+        padding: 15px;
+    }
+}
+
+/* =========================================
+   VIEFOOD MAGAZINE - PREMIUM DESIGN
+========================================= */
+
+.magazine-featured,
+.magazine-regions,
+.magazine-stories,
+.magazine-tips {
+    width: 100%;
+    max-width: 1250px;
+    margin: 75px auto;
+    padding: 0 25px;
+}
+
+/* TIÊU ĐỀ CÁC KHU VỰC */
+
+.magazine-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.magazine-heading > span {
+    display: inline-block;
+    color: #ff5e14;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.magazine-heading h2 {
+    color: #29221e;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.magazine-heading p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   1. FEATURED FOOD
+========================================= */
+
+.featured-card {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    background: #fffaf5;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(65, 40, 20, 0.08);
+}
+
+.featured-image {
+    position: relative;
+    min-height: 360px;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+    display: block;
+}
+
+.featured-label {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #ff5e14;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.featured-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+}
+
+.featured-category {
+    color: #ff5e14;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.featured-content h3 {
+    color: #30231c;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.featured-content p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.featured-read-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 14px 22px;
+    margin-top: 25px;
+    background: #ff5e14;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.featured-read-btn:hover {
+    background: #df4908;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   2. KHÁM PHÁ VÙNG MIỀN
+========================================= */
+
+.region-map {
+    padding: 35px;
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 10% 10%, #fff0df, transparent 45%),
+        linear-gradient(135deg, #fffaf4, #f8eee3);
+    border: 1px solid #f0dfcf;
+}
+
+.region-map-intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: #74472e;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.region-map-intro i {
+    color: #ff5e14;
+    font-size: 25px;
+}
+
+.region-map-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.magazine-region-btn {
+    min-height: 170px;
+    border: 1px solid #edddcd;
+    border-radius: 15px;
+    background: white;
+    color: #513729;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: .3s;
+    padding: 20px 10px;
+}
+
+.magazine-region-btn i {
+    font-size: 30px;
+    color: #ff5e14;
+}
+
+.magazine-region-btn strong {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.magazine-region-btn small {
+    font-size: 12px;
+    color: #888;
+}
+
+.magazine-region-btn:hover,
+.magazine-region-btn.active {
+    background: #ff5e14;
+    border-color: #ff5e14;
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 94, 20, .2);
+}
+
+.magazine-region-btn:hover i,
+.magazine-region-btn.active i,
+.magazine-region-btn:hover small,
+.magazine-region-btn.active small {
+    color: white;
+}
+
+.region-reset-btn {
+    display: block;
+    margin: 25px auto 0;
+    padding: 13px 22px;
+    border: 1px solid #ff5e14;
+    background: transparent;
+    color: #ff5e14;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.region-reset-btn:hover {
+    background: #ff5e14;
+    color: white;
+}
+
+/* =========================================
+   3. FOOD STORIES
+========================================= */
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.story-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #eee7e0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .04);
+    transition: .3s;
+}
+
+.story-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .09);
+}
+
+.story-image {
+    height: 260px;
+    overflow: hidden;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.story-card:hover .story-image img {
+    transform: scale(1.06);
+}
+
+.story-content {
+    padding: 25px;
+}
+
+.story-label {
+    color: #ff5e14;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.story-content h3 {
+    color: #30231c;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.story-content p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.story-read-btn {
+    border: none;
+    background: transparent;
+    color: #ff5e14;
+    font-weight: 700;
+    margin-top: 18px;
+    cursor: pointer;
+}
+
+.story-read-btn:hover {
+    color: #c94100;
+}
+
+/* =========================================
+   4. KITCHEN TIPS
+========================================= */
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.tip-card {
+    padding: 28px 22px;
+    background: #fffaf5;
+    border: 1px solid #f0e4d8;
+    border-radius: 17px;
+    transition: .3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    border-color: #ffb17e;
+    box-shadow: 0 12px 25px rgba(100, 60, 30, .07);
+}
+
+.tip-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    background: #ffeadb;
+    color: #ff5e14;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.tip-category {
+    color: #ff5e14;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.tip-card h3 {
+    color: #30231c;
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+.tip-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   5. FAVORITE BUTTON
+========================================= */
+
+.blog-image {
+    position: relative;
+}
+
+.blog-favorite-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .95);
+    color: #777;
+    font-size: 19px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .3s;
+    z-index: 2;
+}
+
+.blog-favorite-btn:hover {
+    transform: scale(1.12);
+}
+
+.blog-favorite-btn.active {
+    color: #e94343;
+    background: #fff0ed;
+}
+
+.favorite-filter-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 18px;
+    border: 1px solid #f0d6c6;
+    border-radius: 30px;
+    background: white;
+    color: #70432e;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.favorite-filter-btn:hover,
+.favorite-filter-btn.active {
+    color: white;
+    background: #ff5e14;
+    border-color: #ff5e14;
+}
+
+.favorite-filter-btn span {
+    min-width: 23px;
+    height: 23px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #fff0e5;
+    color: #ff5e14;
+    font-size: 12px;
+}
+
+/* =========================================
+   6. STORY MODAL
+========================================= */
+
+.region-story-detail {
+    padding: 10px 0;
+}
+
+.region-story-detail h3 {
+    color: #ff5e14;
+    font-size: 19px;
+    margin: 18px 0 10px;
+}
+
+.region-story-detail p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.story-explore-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 13px 20px;
+    margin-top: 20px;
+    color: white;
+    background: #ff5e14;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.story-explore-btn:hover {
+    background: #d94808;
+}
+
+/* =========================================
+   7. RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+    .region-map-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-card {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image,
+    .featured-image img {
+        min-height: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    .magazine-featured,
+    .magazine-regions,
+    .magazine-stories,
+    .magazine-tips {
+        margin: 45px auto;
+        padding: 0 15px;
+    }
+
+    .magazine-heading h2 {
+        font-size: 24px;
+    }
+
+    .region-map {
+        padding: 18px;
+    }
+
+    .region-map-grid {
+        gap: 10px;
+    }
+
+    .magazine-region-btn {
+        min-height: 145px;
+    }
+
+    .story-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .story-image {
+        height: 220px;
+    }
+
+    .featured-content {
+        padding: 25px;
+    }
+
+    .featured-content h3 {
+        font-size: 25px;
+    }
+}
+/* XÓA NÚT ẨM THỰC MIỀN BỊ THỪA TRÊN NAVBAR BLOG */
+body:has(.blog-main) .navbar > a:first-child,
+body:has(.blog-main) .navbar > button:first-child {
+    /* Không áp dụng để tránh ẩn nhầm logo */
+}

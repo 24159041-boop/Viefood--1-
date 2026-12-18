@@ -1,0 +1,920 @@
+```css
+/* =====================================
+   INPUT THÀNH VIÊN VÀ TÌM KIẾM
+===================================== */
+
+.member-input-box,
+.search-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.member-input-box input,
+.search-box input {
+    width: 100%;
+    height: 50px;
+    padding: 0 16px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: normal;
+}
+
+.member-input-box label,
+.search-box label {
+    height: 24px;
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   DARK MODE
+===================================== */
+
+body.dark-mode {
+    background: #121212 !important;
+    color: #fff;
+}
+
+body.dark-mode .food-card,
+body.dark-mode .region-card,
+body.dark-mode .menu-control-box {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+body.dark-mode .food-content h3,
+body.dark-mode .region-card h3 {
+    color: #fff;
+}
+
+body.dark-mode .food-content p {
+    color: #e0e0e0;
+}
+
+body.dark-mode .member-input-box label,
+body.dark-mode .search-box label {
+    color: #fff;
+}
+
+body.dark-mode .member-input-box input,
+body.dark-mode .search-box input,
+body.dark-mode .qty-box input {
+    background: #2b2b2b;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+body.dark-mode .cart-status {
+    background: #252525;
+    border-color: #444;
+}
+
+body.dark-mode .cart-status p {
+    color: #fff;
+}
+
+body.dark-mode .cart-status a,
+body.dark-mode .cart-status span {
+    color: #ff5e14;
+}
+
+body.dark-mode .menu-hero h1 {
+    color: #fff !important;
+}
+
+.menu-hero h1 span {
+    color: #ff5e14 !important;
+}
+
+body.dark-mode .menu-hero h1 span {
+    color: #ff5e14 !important;
+}
+
+body.dark-mode .menu-hero p {
+    color: #f3f3f3 !important;
+}
+
+body.dark-mode .empty-food {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+
+/* =====================================
+   Ô SỐ LƯỢNG VÀ NÚT THÊM VÀO ĐƠN
+===================================== */
+
+.food-actions {
+    display: grid !important;
+    grid-template-columns: 120px 1fr !important;
+    gap: 12px !important;
+    align-items: center !important;
+}
+
+.qty-box {
+    height: 44px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background: #fff3ec !important;
+    border: 1px solid #ffd8c7 !important;
+    border-radius: 999px !important;
+    padding: 4px !important;
+    overflow: hidden !important;
+}
+
+.qty-box button {
+    width: 34px !important;
+    height: 34px !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background: #ff5e14 !important;
+    color: #fff !important;
+    font-size: 18px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: 0.25s !important;
+}
+
+.qty-box button:hover {
+    background: #1a1a1a !important;
+    transform: scale(1.05) !important;
+}
+
+.qty-box input {
+    width: 38px !important;
+    height: 34px !important;
+    border: none !important;
+    outline: none !important;
+    background: transparent !important;
+    text-align: center !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    color: #1a1a1a !important;
+    padding: 0 !important;
+}
+
+.qty-box input::-webkit-outer-spin-button,
+.qty-box input::-webkit-inner-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0 !important;
+}
+
+.qty-box input[type="number"] {
+    -moz-appearance: textfield !important;
+}
+
+.food-actions > button:last-child {
+    height: 44px !important;
+    border: none !important;
+    border-radius: 999px !important;
+    background: #1a1a1a !important;
+    color: #fff !important;
+    font-size: 14px !important;
+    font-weight: 900 !important;
+    cursor: pointer !important;
+    transition: 0.25s !important;
+}
+
+.food-actions > button:last-child:hover {
+    background: #ff5e14 !important;
+    transform: translateY(-2px) !important;
+}
+
+body.dark-mode .qty-box {
+    background: #2b2b2b !important;
+    border-color: #444 !important;
+}
+
+body.dark-mode .qty-box input {
+    color: #fff !important;
+}
+
+
+/* =====================================
+   PHÂN LOẠI ẨM THỰC VÀ NƯỚC GIẢI KHÁT
+===================================== */
+
+.menu-type-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.menu-type-btn {
+    min-height: 105px;
+    border: 2px solid #eee;
+    border-radius: 20px;
+    background: #fff;
+    color: #333;
+    font-size: 23px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+}
+
+.menu-type-btn i {
+    color: #ff5e14;
+    margin-right: 10px;
+}
+
+.menu-type-btn small {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #777;
+}
+
+.menu-type-btn:hover,
+.menu-type-btn.active {
+    background: #fff3ec;
+    border-color: #ff5e14;
+    transform: translateY(-4px);
+}
+
+.menu-type-btn.active {
+    color: #ff5e14;
+}
+
+
+/* =====================================
+   BỘ LỌC ĐỒ UỐNG
+===================================== */
+
+.drink-category-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.drink-category-box[hidden] {
+    display: none !important;
+}
+
+.drink-category-btn {
+    min-height: 85px;
+    padding: 15px;
+    border: 2px solid transparent;
+    border-radius: 18px;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,.07);
+    transition: 0.3s;
+}
+
+.drink-category-btn i {
+    display: block;
+    font-size: 25px;
+    color: #ff5e14;
+    margin-bottom: 10px;
+}
+
+.drink-category-btn:hover,
+.drink-category-btn.active {
+    border-color: #ff5e14;
+    background: #fff3ec;
+    color: #ff5e14;
+    transform: translateY(-5px);
+}
+
+
+/* =====================================
+   NÚT TẤT CẢ MÓN ĂN
+===================================== */
+
+.food-filter-btn {
+    min-height: 85px;
+    padding: 15px 22px;
+    border: 2px solid transparent;
+    border-radius: 18px;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,.07);
+    transition: 0.3s;
+}
+
+.food-filter-btn:hover,
+.food-filter-btn.active {
+    border-color: #ff5e14;
+    background: #fff3ec;
+    color: #ff5e14;
+    transform: translateY(-5px);
+}
+
+
+/* =====================================
+   DARK MODE - CÁC NÚT PHÂN LOẠI
+===================================== */
+
+body.dark-mode .menu-type-btn,
+body.dark-mode .drink-category-btn,
+body.dark-mode .food-filter-btn {
+    background: #1e1e1e;
+    color: #fff;
+    border-color: #444;
+}
+
+body.dark-mode .menu-type-btn.active,
+body.dark-mode .drink-category-btn.active,
+body.dark-mode .food-filter-btn.active {
+    background: #35241c;
+    border-color: #ff5e14;
+    color: #ff8a50;
+}
+
+body.dark-mode .menu-type-btn small {
+    color: #ccc;
+}
+
+
+/* =====================================
+   ẨN BỘ LỌC KHÔNG ĐƯỢC CHỌN
+===================================== */
+
+#regionBox[hidden],
+#drinkCategoryBox[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   RESPONSIVE - TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .drink-category-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .region-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu-control-box {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cart-status {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* =====================================
+   RESPONSIVE - MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .menu-type-box {
+        grid-template-columns: 1fr;
+    }
+
+    .drink-category-box {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .drink-category-btn {
+        font-size: 13px;
+    }
+
+    .region-box {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-control-box {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-status {
+        grid-column: auto;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-actions {
+        grid-template-columns: 120px 1fr !important;
+    }
+}
+
+/* =========================================
+   FIX GIAO DIỆN PHÂN LOẠI VIEFOOD
+========================================= */
+
+/* Hai nút Ẩm thực và Nước giải khát */
+
+.menu-type-box {
+    width: 100%;
+    max-width: 1100px;
+    margin: 20px auto 25px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.menu-type-btn {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px;
+    border: 2px solid #eee;
+    border-radius: 16px;
+    background: #fff;
+    color: #333;
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .25s;
+    box-shadow: 0 5px 15px rgba(0,0,0,.06);
+}
+
+.menu-type-btn i {
+    color: #ff5e14;
+    margin-right: 8px;
+}
+
+.menu-type-btn small {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #777;
+}
+
+.menu-type-btn:hover,
+.menu-type-btn.active {
+    background: #fff3ec;
+    border-color: #ff5e14;
+    color: #ff5e14;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   BỘ LỌC ẨM THỰC - 4 MIỀN
+========================================= */
+
+#regionBox {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+    align-items: stretch;
+}
+
+#regionBox[hidden] {
+    display: none !important;
+}
+
+.food-filter-btn,
+.region-card {
+    width: 100%;
+    min-height: 65px;
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 14px;
+    background: #fff;
+    color: #333;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .25s;
+    box-shadow: 0 5px 15px rgba(0,0,0,.05);
+}
+
+.food-filter-btn:hover,
+.food-filter-btn.active,
+.region-card:hover,
+.region-card.active {
+    background: #fff3ec;
+    color: #ff5e14;
+    border-color: #ff5e14;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   BỘ LỌC NƯỚC GIẢI KHÁT - 4 LOẠI
+========================================= */
+
+#drinkCategoryBox {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+#drinkCategoryBox[hidden] {
+    display: none !important;
+}
+
+.drink-category-btn {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px;
+    border: 2px solid #eee;
+    border-radius: 16px;
+    background: #fff;
+    color: #333;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .25s;
+    box-shadow: 0 5px 15px rgba(0,0,0,.05);
+}
+
+.drink-category-btn i {
+    display: block;
+    color: #ff5e14;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.drink-category-btn:hover,
+.drink-category-btn.active {
+    background: #fff3ec;
+    color: #ff5e14;
+    border-color: #ff5e14;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+body.dark-mode .menu-type-btn,
+body.dark-mode .food-filter-btn,
+body.dark-mode .region-card,
+body.dark-mode .drink-category-btn {
+    background: #1e1e1e;
+    color: #fff;
+    border-color: #444;
+}
+
+body.dark-mode .menu-type-btn.active,
+body.dark-mode .food-filter-btn.active,
+body.dark-mode .region-card.active,
+body.dark-mode .drink-category-btn.active {
+    background: #35241c;
+    color: #ff8a50;
+    border-color: #ff5e14;
+}
+
+body.dark-mode .menu-type-btn small {
+    color: #ccc;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+    #regionBox {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #drinkCategoryBox {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-type-box {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .menu-type-btn {
+        min-height: 75px;
+        font-size: 17px;
+    }
+
+    #regionBox {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    #drinkCategoryBox {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .food-filter-btn,
+    .region-card,
+    .drink-category-btn {
+        font-size: 13px;
+        min-height: 65px;
+    }
+}
+
+/* DANH SÁCH MÓN ĂN */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    align-items: stretch;
+}
+
+/* THẺ MÓN ĂN */
+.food-card {
+    min-width: 0;
+    width: 100%;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* HÌNH ẢNH MÓN ĂN */
+.food-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.food-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* NỘI DUNG */
+.food-content {
+    padding: 15px;
+}
+
+.food-content h3 {
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.food-content p {
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.food-price {
+    color: #ff5e14;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+/* NÚT VÀ SỐ LƯỢNG */
+.food-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.qty-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.qty-box button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background: #ff5e14;
+    color: white;
+    cursor: pointer;
+}
+
+.qty-box input {
+    width: 30px;
+    text-align: center;
+    border: none;
+}
+
+.add-cart-btn {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 5px;
+    border: none;
+    border-radius: 20px;
+    background: #171717;
+    color: white;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .food-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   THAY ĐỔI PHÔNG CHỮ KHU VỰC ĐẶT MÓN
+===================================== */
+
+/* Nhãn Tên người đặt và Tìm món */
+.member-input-box label,
+.search-box label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: 0.3px;
+}
+
+/* Nội dung bên trong ô nhập */
+.member-input-box input,
+.search-box input {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Khu vực trạng thái đơn nhóm */
+.cart-status {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Dòng Đã thêm vào đơn nhóm */
+.cart-status p {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+/* Số lượng món */
+.cart-status span {
+    font-size: 17px;
+    font-weight: 800;
+}
+
+/* Nút Xem đơn nhóm */
+.cart-status a {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+}
+
+/* Dark mode */
+body.dark-mode .member-input-box label,
+body.dark-mode .search-box label,
+body.dark-mode .cart-status p {
+    color: #fff;
+}
+/* =========================================
+   VIEFOOD - THÔNG BÁO THÊM MÓN + PHÁO HOA
+========================================= */
+
+.viefood-toast {
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translate(-50%, -30px);
+    z-index: 99999;
+
+    width: max-content;
+    max-width: 90%;
+    padding: 18px 28px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #fff;
+    color: #333;
+    border: 2px solid #ff5e14;
+    border-radius: 16px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,.18);
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: .4s ease;
+}
+
+.viefood-toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.viefood-toast-icon {
+    font-size: 28px;
+}
+
+.viefood-toast-message {
+    color: #e95713;
+}
+
+.viefood-fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 99998;
+    pointer-events: none;
+}
+
+body.dark-mode .viefood-toast {
+    background: #252525;
+    color: white;
+}
+
+/* =========================================
+   THÔNG BÁO THÊM MÓN VÀO ĐƠN NHÓM
+========================================= */
+
+.viefood-toast {
+    position: fixed;
+    top: 100px;
+    left: 50%;
+    transform: translate(-50%, -20px);
+    z-index: 10000;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 16px 28px;
+    background: #fff;
+    color: #333;
+    border-left: 5px solid #ff5e14;
+    border-radius: 14px;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,.15);
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: .4s ease;
+}
+
+.viefood-toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.viefood-toast-icon {
+    font-size: 25px;
+}
+
+.viefood-toast-message {
+    color: #ff5e14;
+}
+
+.viefood-fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9998;
+    pointer-events: none;
+}
+
+body.dark-mode .viefood-toast {
+    background: #252525;
+    color: white;
+}
+

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đơn nhóm - VIEFOOD</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/order.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/hero.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<div id="navbar-container"></div>
+    
+
+    <section class="order-hero page-hero">
+        <div class="container">
+            <h1>Đặt đơn nhóm</h1>
+            <p>Cùng bạn bè chọn món.</p>
+        </div>
+    </section>
+
+    <main class="container order-page">
+
+        <section class="invite-box">
+            <div class="invite-title">
+                <div>
+                    <h2>Phòng đặt đơn nhóm</h2>
+                    <p>Tạo link mời để bạn bè cùng tham gia đặt món.</p>
+                </div>
+
+                <button id="copyInviteBtn" type="button">Sao chép link mời</button>
+            </div>
+
+            <div class="invite-link-box">
+                <input type="text" id="inviteLink" readonly>
+            </div>
+
+            <form id="inviteMemberForm" class="invite-member-form">
+                <input type="text" id="inviteMemberName" placeholder="Nhập tên thành viên muốn mời">
+                <button type="submit">Mời thành viên</button>
+            </form>
+
+            <ul id="memberList" class="member-list"></ul>
+        </section>
+
+        <section class="order-form-box">
+            <h2>Thêm món vào đơn nhóm</h2>
+
+            <form id="groupOrderForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="memberName">Tên thành viên</label>
+                        <input type="text" id="memberName" placeholder="Ví dụ: An">
+                        <small id="memberNameError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="foodSelect">Chọn món</label>
+                        <select id="foodSelect">
+                           <option value="">-- Chọn món ăn --</option>
+
+                           <optgroup label="Miền Bắc">
+                              <option value="Phở bò Hà Nội|55000">Phở bò Hà Nội - 55.000đ</option>
+                              <option value="Bún chả Hà Nội|50000">Bún chả Hà Nội - 50.000đ</option>
+                              <option value="Chả cá Lã Vọng|75000">Chả cá Lã Vọng - 75.000đ</option>
+                              <option value="Bánh đa cua Hải Phòng|50000">Bánh đa cua Hải Phòng - 50.000đ</option>
+                              <option value="Nem cua bể Hải Phòng|65000">Nem cua bể Hải Phòng - 65.000đ</option>
+                              <option value="Chả mực Hạ Long|70000">Chả mực Hạ Long - 70.000đ</option>
+                              <option value="Thịt trâu gác bếp|85000">Thịt trâu gác bếp - 85.000đ</option>
+                              <option value="Cơm lam Bắc Kạn|35000">Cơm lam Bắc Kạn - 35.000đ</option>
+                              <option value="Khâu nhục Lạng Sơn|75000">Khâu nhục Lạng Sơn - 75.000đ</option>
+                              <option value="Cá kho làng Vũ Đại|90000">Cá kho làng Vũ Đại - 90.000đ</option>
+                         </optgroup>
+
+                         <optgroup label="Miền Trung">
+                              <option value="Nem chua Thanh Hóa|45000">Nem chua Thanh Hóa - 45.000đ</option>
+                              <option value="Chả tôm Thanh Hóa|55000">Chả tôm Thanh Hóa - 55.000đ</option>
+                              <option value="Bánh gai Tứ Trụ|30000">Bánh gai Tứ Trụ - 30.000đ</option>
+                              <option value="Súp lươn Nghệ An|50000">Súp lươn Nghệ An - 50.000đ</option>
+                              <option value="Cháo canh Nghệ An|45000">Cháo canh Nghệ An - 45.000đ</option>
+                              <option value="Bún bò Huế|55000">Bún bò Huế - 55.000đ</option>
+                              <option value="Cơm hến Huế|45000">Cơm hến Huế - 45.000đ</option>
+                              <option value="Bánh bèo Huế|40000">Bánh bèo Huế - 40.000đ</option>
+                              <option value="Mì Quảng|52000">Mì Quảng - 52.000đ</option>
+                              <option value="Cao lầu Hội An|55000">Cao lầu Hội An - 55.000đ</option>
+                              <option value="Bánh tráng cuốn thịt heo|60000">Bánh tráng cuốn thịt heo - 60.000đ</option>
+                              <option value="Bún chả cá Đà Nẵng|50000">Bún chả cá Đà Nẵng - 50.000đ</option>
+                              <option value="Nem nướng Nha Trang|60000">Nem nướng Nha Trang - 60.000đ</option>
+                              <option value="Cơm gà Phú Yên|52000">Cơm gà Phú Yên - 52.000đ</option>
+                         </optgroup>
+
+                         <optgroup label="Tây Nguyên">
+                              <option value="Gà nướng cơm lam|75000">Gà nướng cơm lam - 75.000đ</option>
+                              <option value="Bún đỏ Buôn Ma Thuột|50000">Bún đỏ Buôn Ma Thuột - 50.000đ</option>
+                              <option value="Phở khô Gia Lai|52000">Phở khô Gia Lai - 52.000đ</option>
+                              <option value="Bò một nắng Gia Lai|85000">Bò một nắng Gia Lai - 85.000đ</option>
+                              <option value="Lẩu lá rừng Kon Tum|95000">Lẩu lá rừng Kon Tum - 95.000đ</option>
+                              <option value="Bánh ướt lòng gà Đà Lạt|55000">Bánh ướt lòng gà Đà Lạt - 55.000đ</option>
+                         </optgroup>
+
+                         <optgroup label="Miền Nam">
+                             <option value="Cơm tấm Sài Gòn|50000">Cơm tấm Sài Gòn - 50.000đ</option>
+                             <option value="Bánh mì Sài Gòn|30000">Bánh mì Sài Gòn - 30.000đ</option>
+                             <option value="Hủ tiếu Nam Vang|55000">Hủ tiếu Nam Vang - 55.000đ</option>
+                             <option value="Bánh xèo miền Tây|60000">Bánh xèo miền Tây - 60.000đ</option>
+                             <option value="Lẩu mắm Cần Thơ|95000">Lẩu mắm Cần Thơ - 95.000đ</option>
+                             <option value="Bún cá Châu Đốc|50000">Bún cá Châu Đốc - 50.000đ</option>
+                             <option value="Bánh canh Trảng Bàng|55000">Bánh canh Trảng Bàng - 55.000đ</option>
+                             <option value="Bánh khọt Vũng Tàu|55000">Bánh khọt Vũng Tàu - 55.000đ</option>
+                             <option value="Lẩu cá đuối Vũng Tàu|95000">Lẩu cá đuối Vũng Tàu - 95.000đ</option>
+                             <option value="Bánh pía Sóc Trăng|35000">Bánh pía Sóc Trăng - 35.000đ</option>
+                         </optgroup>
+                        </select>
+                        <small id="foodSelectError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Số lượng</label>
+                        <input type="number" id="quantity" min="1" value="1">
+                        <small id="quantityError"></small>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-add">
+                    <i class="fa-solid fa-plus"></i> Thêm vào đơn
+                </button>
+            </form>
+        </section>
+
+        <section class="order-list-box">
+            <div class="order-list-title">
+                <h2>Danh sách đơn nhóm</h2>
+                <button id="clearOrderBtn" class="btn-clear">Xóa tất cả</button>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Thành viên</th>
+                            <th>Món ăn</th>
+                            <th>SL</th>
+                            <th>Đơn giá</th>
+                            <th>Thành tiền</th>
+                            <th>Xóa</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="orderTableBody"></tbody>
+                </table>
+            </div>
+
+            <div class="order-summary">
+                <p>Tổng số món: <span id="totalQuantity">0</span></p>
+                <p>Tổng tiền cả nhóm: <span id="totalPrice">0đ</span></p>
+
+                <div class="member-pay-box">
+                    <h3>Tiền từng người cần trả</h3>
+
+                    <table class="member-pay-table">
+                        <thead>
+                            <tr>
+                                <th>Thành viên</th>
+                                <th>Số món</th>
+                                <th>Tổng tiền phải trả</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="memberPayBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <a href="checkout.html" class="btn-checkout">Đi đến thanh toán</a>
+        </section>
+
+    </main>
+    <div id="footer-container"></div>
+    <!-- JavaScript chính -->
+<script src="js/main.js"></script>
+
+<!-- Thư viện hiệu ứng pháo hoa -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<!-- JavaScript trang đơn nhóm -->
+<script src="js/order.js"></script>
+<div id="successPopup" class="success-popup">
+    <div class="success-box">
+        <i class="fa-solid fa-circle-check"></i>
+        <h2>Đặt hàng thành công!</h2>
+        <p>Cảm ơn bạn đã sử dụng dịch vụ của VieFood.</p>
+
+        <button onclick="closeSuccessPopup()">
+            Đóng
+        </button>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thực đơn - VIEFOOD</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/hero.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div id="navbar-container"></div>
+
+    <!-- HERO -->
+    <section class="menu-hero page-hero">
+        <div class="container">
+            <h1>Thực đơn <span>Viefood</span></h1>
+            <p>
+                Khám phá đặc sản Việt Nam theo từng vùng miền
+                và thêm món vào đơn nhóm.
+            </p>
+        </div>
+    </section>
+
+    <main class="container menu-page">
+
+        <!-- THÔNG TIN ĐƠN NHÓM -->
+        <section class="menu-control-box">
+
+            <div class="member-input-box">
+                <label for="memberName">Tên người đặt</label>
+
+                <input
+                    type="text"
+                    id="memberName"
+                    placeholder="Ví dụ: An Việt Anh">
+
+                <small id="memberNameError"></small>
+            </div>
+
+            <div class="search-box">
+                <label for="searchFood">Tìm món / tỉnh thành</label>
+
+                <input
+                    type="text"
+                    id="searchFood"
+                    placeholder="Ví dụ: Thanh Hóa, Huế, Hà Nội...">
+            </div>
+
+            <div class="cart-status">
+                <p>
+                    Đã thêm vào đơn nhóm:
+                    <span id="cartCount">0</span> món
+                </p>
+
+                <a href="order.html">Xem đơn nhóm</a>
+            </div>
+
+        </section>
+
+        <!-- PHÂN LOẠI THỰC ĐƠN -->
+        <section class="menu-type-box">
+
+            <button
+                class="menu-type-btn active"
+                id="foodTab"
+                data-type="food">
+
+                <i class="fas fa-utensils"></i>
+                Ẩm thực
+
+                <small>Đặc sản Việt Nam</small>
+
+            </button>
+
+            <button
+                class="menu-type-btn"
+                id="drinkTab"
+                data-type="drink">
+
+                <i class="fas fa-mug-hot"></i>
+                Nước giải khát
+
+                <small>Các loại thức uống</small>
+
+            </button>
+
+        </section>
+
+        <!-- BỘ LỌC ẨM THỰC -->
+        <section id="regionBox">
+
+            <button
+                class="food-filter-btn active"
+                data-category="all">
+                Tất cả món ăn
+            </button>
+
+            <button
+                class="region-card"
+                data-category="mien-bac">
+                Miền Bắc
+            </button>
+
+            <button
+                class="region-card"
+                data-category="mien-trung">
+                Miền Trung
+            </button>
+
+            <button
+                class="region-card"
+                data-category="tay-nguyen">
+                Tây Nguyên
+            </button>
+
+            <button
+                class="region-card"
+                data-category="mien-nam">
+                Miền Nam
+            </button>
+
+        </section>
+
+        <!-- BỘ LỌC NƯỚC GIẢI KHÁT -->
+        <section id="drinkCategoryBox" hidden>
+
+            <button
+                class="drink-category-btn"
+                data-category="coffee">
+                <i class="fas fa-mug-hot"></i>
+                Cà phê
+            </button>
+
+            <button
+                class="drink-category-btn"
+                data-category="tea">
+                <i class="fas fa-leaf"></i>
+                Trà
+            </button>
+
+            <button
+                class="drink-category-btn"
+                data-category="juice">
+                <i class="fas fa-glass-water"></i>
+                Nước ép & Sinh tố
+            </button>
+
+            <button
+                class="drink-category-btn"
+                data-category="soft-drinks">
+                <i class="fas fa-bottle-water"></i>
+                Nước đóng chai & Nước ngọt
+            </button>
+
+        </section>
+
+        <!-- DANH SÁCH MÓN ĂN VÀ NƯỚC UỐNG -->
+        <section class="food-grid" id="foodGrid">
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer-container"></div>
+
+  
+    <!-- JAVASCRIPT -->
+<script src="js/main.js"></script>
+<script src="js/menu.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIEFOOD - Trải nghiệm ẩm thực Việt</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/hero.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container nav-content">
+        <div class="logo">
+            <h2>VIEFOOD</h2>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="menu.html">Thực đơn</a></li>
+                <li><a href="order.html">Đơn nhóm</a></li>
+                <li><a href="checkout.html">Thanh toán</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">Về chúng tôi</a></li>
+                <li><a href="contact.html">Liên hệ</a></li>
+            </ul>
+        </nav>
+
+        <div id="authArea" class="auth-area"></div>
+    </div>
+</header>
+    <section class="hero page-hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Trải nghiệm ẩm thực <span>cùng Viefood</span></h1>
+                <p>Nền tảng đặt đồ ăn chất lượng, đậm đà bản sắc văn hóa Việt Nam.</p>
+                <div class="cta-buttons">
+                    <a href="menu.html" class="btn-primary">ĐẶT MÓN NGAY →</a>
+</p>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div id="map" style="height: 400px; width: 500px; border-radius: 20px;"></div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="features container">
+        <div class="feature-card"><i class="fa-solid fa-utensils"></i><h3>MENU ĐA DẠNG</h3></div>
+        <div class="feature-card"><i class="fa-solid fa-users"></i><h3>ĐẶT HÀNG NHÓM</h3></div>
+        <div class="feature-card"><i class="fa-solid fa-calculator"></i><h3>CHIA BILL TỰ ĐỘNG</h3></div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>Viefood.</h3>
+                <p>Nền tảng đặt món ăn nhóm hàng đầu dành cho những người yêu ẩm thực Việt Nam.</p>
+            </div>
+            <div class="footer-links">
+                <h3>KHÁM PHÁ</h3>
+                <ul>
+                    <li><a href="menu.html">Thực đơn</a></li>
+                    <li><a href="order.html">Đặt món nhóm</a></li>
+                </ul>
+            </div>
+            <div class="footer-support">
+                <h3>HỖ TRỢ</h3>
+                <ul>
+                    <li><a href="#">Trung tâm trợ giúp</a></li>
+                    <li><a href="#">Điều khoản dịch vụ</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>KẾT NỐI</h3>
+                <div class="social-icons">
+                    <a href="#">FB</a> <a href="#">IG</a> <a href="#">YT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 VIEFOOD PROJECT.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        var map = L.map('map').setView([10.762622, 106.660172], 13);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+        L.marker([10.762622, 106.660172]).addTo(map).bindPopup("VIEFOOD");
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>

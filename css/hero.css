@@ -1,0 +1,80 @@
+
+/* =================================
+   VIEFOOD - HERO DÙNG CHUNG
+================================= */
+
+.page-hero {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.48),
+            rgba(0, 0, 0, 0.48)
+        ),
+        url("../assets/images/vietnam-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 380px;
+    padding: 100px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #ffffff;
+}
+
+.page-hero h1 {
+    color: #ffffff;
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.page-hero h1 span {
+    color: #ff5e14;
+}
+
+.page-hero p {
+    color: #f5f5f5;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .page-hero {
+        min-height: 280px;
+        padding: 75px 15px;
+    }
+
+    .page-hero h1 {
+        font-size: 34px;
+    }
+
+    .page-hero p {
+        font-size: 15px;
+    }
+}
+
+/* =====================================
+   NỀN CHUNG TOÀN BỘ WEBSITE VIEFOOD
+===================================== */
+
+body:not(.dark-mode) {
+    background:
+        linear-gradient(
+            rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.88)
+        ),
+        url("../assets/images/vietnam-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Về VieFood - Giới thiệu dự án</title>
+    <!-- Liên kết các file CSS theo cấu trúc thư mục của bạn -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Thanh điều hướng (Navbar) theo mẫu image_cabf45.png -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo"><h2>VIEFOOD</h2></div>
+            
+            <nav>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="menu.html">Thực đơn</a></li>
+                    <li><a href="order.html">Đơn nhóm</a></li>
+                    <li><a href="checkout.html">Thanh toán</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">Về chúng tôi</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+<button id="themeToggle" class="theme-btn">
+    🌙
+</button>
+        </div>
+    </header>
+
+    
+<!-- Banner lớn -->
+<section class="about-banner page-hero">
+    <div class="container">
+        <h1>Về <span>VieFood</span></h1>
+        <p>Một nền tảng - Trọn vẹn hương vị Bắc, Trung, Nam</p>
+    </div>
+</section>
+
+
+    <!-- Phần Giới thiệu dự án -->
+    <section class="project-intro">
+        <h2 class="section-title">Giới thiệu dự án</h2>
+        <div class="intro-text">
+            <p>VieFood là nền tảng đặt món ăn trực tuyến giúp người dùng dễ dàng tìm kiếm các món ăn đặc trưng của ba miền Bắc - Trung - Nam Việt Nam.</p>
+            <p>Hệ thống được xây dựng nhằm mang đến trải nghiệm đặt món nhanh chóng, thuận tiện, đồng thời góp phần quảng bá văn hóa ẩm thực Việt Nam đến với mọi người.</p>
+        </div>
+
+        <!-- Khối hiển thị 3 miền -->
+        <div class="regions-grid">
+            <div class="region-card">
+                <h3>🍜 Miền Bắc</h3>
+                <p>Các món ăn truyền thống đậm đà bản sắc.</p>
+            </div>
+            <div class="region-card">
+                <h3>🌶️ Miền Trung</h3>
+                <p>Ẩm thực đặc trưng với hương vị riêng biệt.</p>
+            </div>
+            <div class="region-card">
+                <h3>🍲 Miền Nam</h3>
+                <p>Đa dạng món ăn phong phú và hấp dẫn.</p>
+            </div>
+        </div>
+    </section>
+
+<!-- PHẦN ĐỘI NGŨ PHÁT TRIỂN -->
+<section class="team-section">
+    <h2 class="section-title">Đội Ngũ Phát Triển</h2>
+
+    <p class="team-description">
+        Những thành viên đáng yêu đứng sau dự án VIEFOOD ❤️
+    </p>
+
+    <div class="team-grid">
+
+        <!-- Thành viên 1 -->
+        <div class="member-card">
+            <div class="member-avatar">🐰</div>
+            <h4>Nguyễn Châu Linh</h4>
+            <p>25132083</p>
+        </div>
+
+        <!-- Thành viên 2 -->
+        <div class="member-card">
+            <div class="member-avatar">🐱</div>
+            <h4>Nguyễn Tăng Anh Khoa</h4>
+            <p>25132071</p>
+        </div>
+
+        <!-- Thành viên 3 -->
+        <div class="member-card">
+            <div class="member-avatar">🦊</div>
+            <h4>Nguyễn Đắc Tuấn</h4>
+            <p>25132180</p>
+        </div>
+
+        <!-- Thành viên 4 -->
+        <div class="member-card">
+            <div class="member-avatar">🐼</div>
+            <h4>Nguyễn Thanh Khang</h4>
+            <p>25132064</p>
+        </div>
+
+        <!-- Thành viên 5 -->
+        <div class="member-card">
+            <div class="member-avatar">🐻</div>
+            <h4>Lê Thị Thanh Ngân</h4>
+            <p>24159041</p>
+        </div>
+
+        <!-- Thành viên 6 -->
+        <div class="member-card">
+            <div class="member-avatar">🐣</div>
+            <h4>Lê Đình Thuật</h4>
+            <p>25132150</p>
+        </div>
+
+        <!-- Thành viên 7 -->
+        <div class="member-card">
+            <div class="member-avatar">🐹</div>
+            <h4>Phạm Vũ Thy Ngân</h4>
+            <p>24159043</p>
+        </div>
+
+        <!-- Thành viên 8 -->
+        <div class="member-card">
+            <div class="member-avatar">🐨</div>
+            <h4>Tống Thành Trung</h4>
+            <p>25132178</p>
+        </div>
+
+    </div>
+</section>
+<script src="js/about.js"></script>
+<div id="memberModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2 id="memberName"></h2>
+        <p id="memberInfo"></p>
+
+    </div>
+</div>
+<div id="footer-container"></div>
+<script src="js/main.js"></script>
+<script src="js/about.js"></script>
+</body>
+</html>
+

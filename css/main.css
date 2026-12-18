@@ -1,0 +1,1399 @@
+/* --- Biến màu sắc thương hiệu --- */
+:root {
+    --primary-color: #FF5E14; /* Màu cam Viefood */
+    --accent-color: #F8B12F;  /* Màu vàng nhấn */
+    --dark-bg: #1A1A1A;      /* Màu đen chủ đạo */
+    --light-bg: #FFFFFF;     /* Màu trắng */
+    --gray-bg: #F9F9F9;
+    --text-main: #333333;
+}
+
+/* --- Reset & Base --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'sans-serif';
+}
+
+body {
+    background-color: var(--gray-bg);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Navbar "Pro-Vip" (Sticky & Glassmorphism) --- */
+.navbar-wrapper {
+    position: sticky;
+    top: 0; /* Đã sửa thành 0 để dính chặt vào mép trên màn hình */
+    z-index: 1000;
+    width: 100%;
+    padding: 15px 20px;
+}
+
+.navbar {
+    background: rgba(255, 255, 255, 0.85); /* Tăng nhẹ độ đậm để rõ hơn */
+    backdrop-filter: blur(15px);         /* Hiệu ứng làm mờ */
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 50px;                  /* Bo tròn hoàn toàn */
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;       /* Logo trái, menu phải */
+    align-items: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Logo: Nổi bật & To hơn --- */
+.logo h2 {
+    margin: 0;
+    color: var(--primary-color);
+    font-size: 2rem;           /* Tăng size logo */
+    font-weight: 900;          /* Đậm nét */
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+/* --- Menu Links --- */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 600;          /* Đậm hơn chút cho dễ nhìn */
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: rgba(255, 94, 20, 0.1);
+    color: var(--primary-color);
+}
+
+/* --- Utility Classes --- */
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--dark-bg);
+}
+.theme-btn{
+    position:fixed;
+    top:20px;
+    right:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#ff5e14;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    z-index:9999;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+.theme-btn:hover{
+    transform:scale(1.1);
+}
+.dark-mode{
+    background:#111 !important;
+    color:white !important;
+}
+
+.dark-mode .food-card,
+.dark-mode .menu-control-box,
+.dark-mode .region-card,
+.dark-mode .cart-status{
+    background:#1f1f1f;
+    color:white;
+}
+
+.dark-mode input,
+.dark-mode select{
+    background:#2b2b2b;
+    color:white;
+    border:1px solid #555;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p{
+    color:white;
+}
+
+.auth-area {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.login-btn,
+.logout-btn,
+.points-pill {
+    text-decoration: none;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn {
+    background: #ff5e14;
+    color: white;
+}
+
+.login-btn:hover {
+    background: #1a1a1a;
+}
+
+.points-pill {
+    background: #fff3ec;
+    color: #ff5e14;
+    border: 1px solid #ffd8c7;
+}
+
+.points-pill:hover {
+    background: #ff5e14;
+    color: white;
+}
+
+.user-name {
+    color: #333;
+    font-weight: 700;
+}
+
+.logout-btn {
+    background: #1a1a1a;
+    color: white;
+}
+
+.logout-btn:hover {
+    background: #ff5e14;
+}
+.navbar .nav-content {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 20px !important;
+    flex-wrap: nowrap !important;
+}
+
+.navbar .nav-content nav {
+    flex: 1 !important;
+}
+
+.navbar .nav-content .nav-links {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 22px !important;
+    flex-wrap: nowrap !important;
+}
+
+.navbar .nav-content .nav-links li {
+    white-space: nowrap !important;
+}
+
+.auth-area {
+    margin-left: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+.login-btn {
+    display: inline-block !important;
+    background: #ff5e14 !important;
+    color: white !important;
+    padding: 10px 18px !important;
+    border-radius: 999px !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    text-decoration: none !important;
+}
+
+.navbar-wrapper {
+    width: 100% !important;
+    padding: 10px 20px !important;
+}
+
+.navbar-wrapper .navbar {
+    width: 100% !important;
+    max-width: 1250px !important;
+    margin: 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    gap: 18px !important;
+    padding: 12px 28px !important;
+    border-radius: 999px !important;
+}
+
+.navbar-wrapper .logo h2 {
+    font-size: 28px !important;
+    white-space: nowrap !important;
+}
+
+.navbar-wrapper nav {
+    flex: 1 !important;
+}
+
+.navbar-wrapper .nav-links {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 18px !important;
+    flex-wrap: nowrap !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.navbar-wrapper .nav-links li {
+    white-space: nowrap !important;
+}
+
+.navbar-wrapper .nav-links a {
+    display: inline-block !important;
+    white-space: nowrap !important;
+
+    font-size: 14px !important;
+    padding: 8px 10px !important;
+}
+
+.navbar-wrapper .auth-area {
+    flex-shrink: 0 !important;
+    margin-left: 8px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    white-space: nowrap !important;
+}
+
+.navbar-wrapper .login-btn,
+.navbar-wrapper .logout-btn,
+.navbar-wrapper .points-pill {
+    white-space: nowrap !important;
+    font-size: 13px !important;
+    padding: 9px 14px !important;
+}
+/* ===============================
+   CHECK-IN / POINTS / REDEEM
+================================ */
+
+.checkin-btn {
+    border: none;
+    background: #fff3ec;
+    color: #ff5e14;
+    border: 1px solid #ffd8c7;
+    padding: 9px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.checkin-btn:hover {
+    background: #ff5e14;
+    color: white;
+}
+
+.checkin-btn:disabled {
+    background: #eeeeee;
+    color: #777777;
+    border-color: #dddddd;
+    cursor: not-allowed;
+}
+
+.point-redeem-box {
+    margin-top: 22px;
+    background: #fff7f2;
+    border: 1px solid #ffd8c7;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.point-redeem-box h2 {
+    color: #ff5e14;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.point-redeem-box p {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.point-redeem-box a {
+    color: #ff5e14;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.point-redeem-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.point-redeem-row input {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    outline: none;
+}
+
+.point-redeem-row input:focus {
+    border-color: #ff5e14;
+}
+
+.point-redeem-row button {
+    border: none;
+    background: #ff5e14;
+    color: white;
+    border-radius: 10px;
+    padding: 0 18px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.point-redeem-row button:hover {
+    background: #1a1a1a;
+}
+
+.point-redeem-row button:disabled,
+.point-redeem-row input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#pointRedeemError {
+    color: red;
+    display: block;
+    min-height: 18px;
+}
+
+.point-rule {
+    font-size: 14px;
+    color: #666;
+}
+
+body.dark-mode .point-redeem-box {
+    background: #252525;
+    border-color: #444;
+}
+
+body.dark-mode .point-redeem-box p,
+body.dark-mode .point-rule {
+    color: #eeeeee;
+}
+
+body.dark-mode .point-redeem-row input {
+    background: #333;
+    color: white;
+    border-color: #555;
+}
+/* ==================================================
+   FIX HEADER + FOOTER ĐỒNG BỘ TOÀN WEBSITE VIEFOOD
+================================================== */
+
+/* Font chữ chung, không phá icon Font Awesome */
+body,
+input,
+button,
+select,
+textarea,
+a,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+span,
+label {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif !important;
+}
+
+.fa,
+.fa-solid,
+.fa-regular {
+    font-family: "Font Awesome 6 Free" !important;
+}
+
+.fab,
+.fa-brands {
+    font-family: "Font Awesome 6 Brands" !important;
+}
+
+/* ================= HEADER CHUNG ================= */
+
+.navbar-wrapper {
+    width: 100% !important;
+    padding: 14px 20px !important;
+    background: transparent !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+}
+
+/* Header viết trực tiếp trong index/about/contact */
+header.navbar {
+    width: 100% !important;
+    padding: 14px 20px !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+}
+
+/* Khối trắng bo tròn của header */
+.navbar-wrapper .navbar,
+header.navbar .nav-content {
+    max-width: 1280px !important;
+    width: calc(100% - 40px) !important;
+    min-height: 64px !important;
+
+    margin: 0 auto !important;
+    padding: 0 32px !important;
+
+    background: rgba(255, 255, 255, 0.96) !important;
+    border-radius: 999px !important;
+    border: none !important;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08) !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 22px !important;
+}
+
+/* Logo */
+.logo {
+    flex-shrink: 0 !important;
+}
+
+.logo h2 {
+    margin: 0 !important;
+    color: #ff5e14 !important;
+
+    font-size: 28px !important;
+    line-height: 1 !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.5px !important;
+
+    white-space: nowrap !important;
+}
+
+/* Menu */
+.navbar-wrapper .navbar nav,
+header.navbar .nav-content nav {
+    flex: 1 !important;
+    display: flex !important;
+    justify-content: center !important;
+}
+
+.nav-links {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 18px !important;
+    flex-wrap: nowrap !important;
+}
+
+.nav-links li {
+    list-style: none !important;
+    white-space: nowrap !important;
+}
+
+.nav-links a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    height: 36px !important;
+
+    text-decoration: none !important;
+    color: #222222 !important;
+
+    font-size: 14px !important;
+    line-height: 1 !important;
+    font-weight: 700 !important;
+
+    padding: 0 8px !important;
+    border-radius: 999px !important;
+
+    white-space: nowrap !important;
+    transition: 0.25s !important;
+}
+
+.nav-links a:hover {
+    color: #ff5e14 !important;
+    background: #fff3ec !important;
+}
+
+/* Khu đăng nhập / điểm */
+.auth-area {
+    margin-left: auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+
+    gap: 8px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+.login-btn,
+.logout-btn,
+.points-pill,
+.checkin-btn {
+    height: 38px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    border: none !important;
+    outline: none !important;
+
+    padding: 0 14px !important;
+    border-radius: 999px !important;
+
+    font-size: 13px !important;
+    line-height: 1 !important;
+    font-weight: 800 !important;
+
+    text-decoration: none !important;
+    white-space: nowrap !important;
+    cursor: pointer !important;
+
+    transition: 0.25s !important;
+}
+
+.login-btn {
+    background: #ff5e14 !important;
+    color: #ffffff !important;
+}
+
+.login-btn:hover {
+    background: #1a1a1a !important;
+}
+
+.points-pill {
+    background: #fff3ec !important;
+    color: #ff5e14 !important;
+    border: 1px solid #ffd8c7 !important;
+    cursor: default !important;
+}
+
+.checkin-btn {
+    background: #eeeeee !important;
+    color: #555555 !important;
+}
+
+.checkin-btn:hover {
+    background: #ff5e14 !important;
+    color: #ffffff !important;
+}
+
+.checkin-btn:disabled {
+    background: #dddddd !important;
+    color: #777777 !important;
+    cursor: not-allowed !important;
+}
+
+.user-name {
+    color: #222222 !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    white-space: nowrap !important;
+}
+
+.logout-btn {
+    background: #1a1a1a !important;
+    color: #ffffff !important;
+}
+
+.logout-btn:hover {
+    background: #ff5e14 !important;
+}
+
+/* ================= FOOTER CHUNG ================= */
+
+.footer {
+    width: 100% !important;
+    margin-top: 80px !important;
+    padding: 70px 20px 25px !important;
+
+    background: #1a1a1a !important;
+    color: #ffffff !important;
+}
+
+.footer-content {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+
+    display: grid !important;
+    grid-template-columns: 2fr 1fr 1fr 1fr !important;
+    gap: 42px !important;
+    align-items: start !important;
+}
+
+.footer h3 {
+    margin: 0 0 18px !important;
+
+    color: #ff5e14 !important;
+    font-size: 18px !important;
+    font-weight: 900 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.5px !important;
+}
+
+.footer-info h3 {
+    color: #ffffff !important;
+    font-size: 24px !important;
+}
+
+.footer p {
+    margin: 0 !important;
+    color: #dddddd !important;
+
+    font-size: 15px !important;
+    line-height: 1.7 !important;
+}
+
+.footer ul {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.footer li {
+    margin-bottom: 12px !important;
+}
+
+.footer a {
+    color: #dddddd !important;
+    text-decoration: none !important;
+    font-size: 15px !important;
+    transition: 0.25s !important;
+}
+
+.footer a:hover {
+    color: #ff5e14 !important;
+}
+
+.social-icons {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.social-icons a {
+    width: 42px !important;
+    height: 36px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: #333333 !important;
+    color: #ffffff !important;
+    border-radius: 8px !important;
+
+    font-size: 13px !important;
+    font-weight: 800 !important;
+}
+
+.social-icons a:hover {
+    background: #ff5e14 !important;
+    color: #ffffff !important;
+}
+
+.footer-bottom {
+    max-width: 1200px !important;
+    margin: 45px auto 0 !important;
+    padding-top: 20px !important;
+
+    border-top: 1px solid #333333 !important;
+    text-align: center !important;
+}
+
+.footer-bottom p {
+    color: #999999 !important;
+    font-size: 14px !important;
+}
+
+/* ================= DARK MODE ================= */
+
+body.dark-mode .navbar-wrapper .navbar,
+body.dark-mode header.navbar .nav-content {
+    background: #1f1f1f !important;
+}
+
+body.dark-mode .nav-links a {
+    color: #ffffff !important;
+}
+
+body.dark-mode .nav-links a:hover {
+    color: #ff8c42 !important;
+    background: #2d2d2d !important;
+}
+
+body.dark-mode .user-name {
+    color: #ffffff !important;
+}
+
+body.dark-mode .points-pill {
+    background: #2d2d2d !important;
+    color: #ff8c42 !important;
+    border-color: #555555 !important;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1180px) {
+    .navbar-wrapper .navbar,
+    header.navbar .nav-content {
+        padding: 0 22px !important;
+        gap: 14px !important;
+    }
+
+    .nav-links {
+        gap: 11px !important;
+    }
+
+    .nav-links a {
+        font-size: 13px !important;
+        padding: 0 5px !important;
+    }
+
+    .logo h2 {
+        font-size: 24px !important;
+    }
+
+    .login-btn,
+    .logout-btn,
+    .points-pill,
+    .checkin-btn {
+        font-size: 12px !important;
+        padding: 0 10px !important;
+    }
+
+    .user-name {
+        font-size: 12px !important;
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar-wrapper .navbar,
+    header.navbar .nav-content {
+        width: calc(100% - 20px) !important;
+        min-height: auto !important;
+        padding: 18px !important;
+        border-radius: 28px !important;
+
+        flex-direction: column !important;
+        gap: 14px !important;
+    }
+
+    .navbar-wrapper .navbar nav,
+    header.navbar .nav-content nav {
+        width: 100% !important;
+    }
+
+    .nav-links {
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+    }
+
+    .auth-area {
+        margin-left: 0 !important;
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 30px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-content {
+        grid-template-columns: 1fr !important;
+    }
+}
+/* ==================================================
+   VIEFOOD CUSTOM NOTIFICATION
+================================================== */
+
+.viefood-alert-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 99999;
+    animation: alertFadeIn 0.25s ease;
+}
+
+.viefood-alert-box {
+    width: 420px;
+    max-width: 90%;
+
+    background: #ffffff;
+    border-radius: 26px;
+    padding: 34px 30px;
+
+    text-align: center;
+
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.22);
+    animation: alertPopUp 0.35s ease;
+}
+
+.viefood-alert-icon {
+    width: 78px;
+    height: 78px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+    color: white;
+
+    background: linear-gradient(135deg, #ff5e14, #f8b12f);
+    box-shadow: 0 12px 30px rgba(255, 94, 20, 0.35);
+}
+
+.viefood-alert-box h2 {
+    color: #ff5e14;
+    font-size: 26px;
+    margin-bottom: 12px;
+    font-weight: 900;
+}
+
+.viefood-alert-box p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.viefood-alert-btn {
+    border: none;
+    background: #ff5e14;
+    color: white;
+
+    padding: 13px 32px;
+    border-radius: 999px;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.viefood-alert-btn:hover {
+    background: #1a1a1a;
+    transform: translateY(-2px);
+}
+
+@keyframes alertFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes alertPopUp {
+    from {
+        opacity: 0;
+        transform: scale(0.75) translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+body.dark-mode .viefood-alert-box {
+    background: #1f1f1f;
+}
+
+body.dark-mode .viefood-alert-box p {
+    color: #eeeeee;
+}
+/* ==================================================
+   FIX AUTH KHÔNG BỊ TRÀN RA NGOÀI HEADER
+================================================== */
+
+.navbar-wrapper {
+    width: 100% !important;
+    padding: 8px 10px !important;
+    background: transparent !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+}
+
+header.navbar {
+    width: 100% !important;
+    padding: 8px 10px !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+}
+
+/* Khung trắng bo tròn */
+.navbar-wrapper .navbar,
+header.navbar .nav-content {
+    width: calc(100% - 20px) !important;
+    max-width: 1320px !important;
+    min-height: 58px !important;
+
+    margin: 0 auto !important;
+    padding: 0 22px !important;
+
+    background: rgba(255, 255, 255, 0.97) !important;
+    border-radius: 999px !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08) !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    gap: 12px !important;
+    overflow: hidden !important;
+}
+
+/* Logo */
+.logo {
+    flex-shrink: 0 !important;
+}
+
+.logo h2 {
+    margin: 0 !important;
+    color: #ff5e14 !important;
+    font-size: 25px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+}
+
+/* Menu giữa */
+.navbar-wrapper .navbar nav,
+header.navbar .nav-content nav {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+}
+
+.nav-links {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 13px !important;
+    flex-wrap: nowrap !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.nav-links li {
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+.nav-links a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    height: 34px !important;
+    padding: 0 4px !important;
+
+    color: #222 !important;
+    text-decoration: none !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+}
+
+/* Cụm điểm / điểm danh / user / đăng xuất */
+.auth-area {
+    margin-left: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+
+    gap: 6px !important;
+    white-space: nowrap !important;
+
+    flex-shrink: 0 !important;
+    max-width: fit-content !important;
+}
+
+.login-btn,
+.logout-btn,
+.points-pill,
+.checkin-btn {
+    height: 34px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 11px !important;
+    border-radius: 999px !important;
+    border: none !important;
+
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+
+    text-decoration: none !important;
+    cursor: pointer !important;
+}
+
+.points-pill {
+    background: #fff3ec !important;
+    color: #ff5e14 !important;
+    border: 1px solid #ffd8c7 !important;
+    cursor: default !important;
+}
+
+.checkin-btn {
+    background: #eeeeee !important;
+    color: #666 !important;
+}
+
+.checkin-btn:disabled {
+    background: #dddddd !important;
+    color: #777 !important;
+    cursor: not-allowed !important;
+}
+
+.user-name {
+    color: #222 !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    white-space: nowrap !important;
+}
+
+.login-btn {
+    background: #ff5e14 !important;
+    color: white !important;
+}
+
+.logout-btn {
+    background: #1a1a1a !important;
+    color: white !important;
+}
+
+/* Màn hình hơi nhỏ thì ẩn tên user để không bị tràn */
+@media (max-width: 1200px) {
+    .user-name {
+        display: none !important;
+    }
+
+    .nav-links {
+        gap: 10px !important;
+    }
+
+    .nav-links a {
+        font-size: 12px !important;
+    }
+
+    .logo h2 {
+        font-size: 23px !important;
+    }
+
+    .login-btn,
+    .logout-btn,
+    .points-pill,
+    .checkin-btn {
+        font-size: 11px !important;
+        padding: 0 9px !important;
+    }
+}
+
+/* Mobile thì xuống hàng cho đẹp */
+@media (max-width: 900px) {
+    .navbar-wrapper .navbar,
+    header.navbar .nav-content {
+        width: calc(100% - 16px) !important;
+        height: auto !important;
+        padding: 16px !important;
+        border-radius: 26px !important;
+
+        flex-direction: column !important;
+        gap: 12px !important;
+        overflow: visible !important;
+    }
+
+    .nav-links {
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+    }
+
+    .auth-area {
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+    }
+
+    .user-name {
+        display: inline-flex !important;
+    }
+}
+/* ==================================================
+   DARK MODE BUTTON + DARK MODE FIX
+================================================== */
+
+.theme-toggle-btn,
+#themeToggle {
+    width: 38px !important;
+    height: 38px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    border: none !important;
+    border-radius: 50% !important;
+
+    background: #ff5e14 !important;
+    color: white !important;
+
+    font-size: 18px !important;
+    cursor: pointer !important;
+
+    flex-shrink: 0 !important;
+    transition: 0.3s !important;
+}
+
+.theme-toggle-btn:hover,
+#themeToggle:hover {
+    background: #1a1a1a !important;
+    transform: rotate(20deg) scale(1.05);
+}
+
+/* Nền tối toàn trang */
+body.dark-mode {
+    background: #121212 !important;
+    color: #ffffff !important;
+}
+
+/* Header tối */
+body.dark-mode .navbar-wrapper .navbar,
+body.dark-mode header.navbar .nav-content {
+    background: #1f1f1f !important;
+}
+
+body.dark-mode .nav-links a {
+    color: #ffffff !important;
+}
+
+body.dark-mode .nav-links a:hover {
+    color: #ff8c42 !important;
+    background: #2d2d2d !important;
+}
+
+body.dark-mode .logo h2 {
+    color: #ff8c42 !important;
+}
+
+/* User / điểm */
+body.dark-mode .user-name {
+    color: #ffffff !important;
+}
+
+body.dark-mode .points-pill {
+    background: #2d2d2d !important;
+    color: #ff8c42 !important;
+    border-color: #555555 !important;
+}
+
+body.dark-mode .checkin-btn {
+    background: #333333 !important;
+    color: #dddddd !important;
+}
+
+body.dark-mode .logout-btn {
+    background: #ff5e14 !important;
+    color: #ffffff !important;
+}
+
+/* Card/form tối */
+body.dark-mode .hero,
+body.dark-mode .about-home,
+body.dark-mode .auth-page,
+body.dark-mode .menu-page,
+body.dark-mode .order-page,
+body.dark-mode .checkout-page {
+    background: #121212 !important;
+}
+
+body.dark-mode .about-home .container,
+body.dark-mode .feature-card,
+body.dark-mode .auth-box,
+body.dark-mode .menu-control-box,
+body.dark-mode .food-card,
+body.dark-mode .region-card,
+body.dark-mode .invite-box,
+body.dark-mode .order-form-box,
+body.dark-mode .order-list-box,
+body.dark-mode .checkout-box {
+    background: #1f1f1f !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p,
+body.dark-mode label {
+    color: #ffffff !important;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    background: #2b2b2b !important;
+    color: #ffffff !important;
+    border-color: #555555 !important;
+}
+
+/* Footer tối giữ nguyên đẹp */
+body.dark-mode .footer {
+    background: #111111 !important;
+}
+/* ==================================================
+   FIX DARK MODE BUTTON KHÔNG ĐÈ ĐĂNG XUẤT
+================================================== */
+
+#themeToggle,
+.theme-btn,
+.theme-toggle-btn {
+    position: static !important;
+    top: auto !important;
+    right: auto !important;
+    left: auto !important;
+    bottom: auto !important;
+
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    border: none !important;
+    border-radius: 999px !important;
+
+    background: #ff5e14 !important;
+    color: white !important;
+
+    font-size: 16px !important;
+    line-height: 1 !important;
+
+    cursor: pointer !important;
+    flex-shrink: 0 !important;
+
+    box-shadow: none !important;
+    transform: none !important;
+    z-index: auto !important;
+}
+
+#themeToggle:hover,
+.theme-btn:hover,
+.theme-toggle-btn:hover {
+    background: #1a1a1a !important;
+    transform: none !important;
+}
+
+/* Cụm auth luôn nằm cùng hàng */
+.auth-area {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    overflow: visible !important;
+}
+
+.logout-btn {
+    margin-right: 0 !important;
+}

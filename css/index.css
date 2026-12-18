@@ -1,0 +1,518 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+/* --- Biến màu sắc toàn cục --- */
+:root {
+    --primary-color: #FF5E14;
+    --dark-color: #1A1A1A;
+    --light-color: #FFFFFF;
+    --gray-bg: #F9F9F9;
+}
+
+/* --- Hero Section --- */
+.hero {
+    padding: 80px 0;
+    background: var(--light-color);
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text h1{
+    font-size:4rem;
+    font-weight:700;
+    color:var(--dark-color);
+    line-height:1.2;
+    margin-bottom:25px;
+}
+.hero-text h1 span {
+    color: var(--primary-color);
+}
+
+.hero-text p {
+    font-size: 1.25rem;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* --- Map Container --- */
+.hero-image {
+    flex: 1;
+}
+
+#map {
+    border-radius: 30px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.1);
+    border: 5px solid white;
+}
+
+/* --- Nút bấm --- */
+.btn-primary {
+    background: var(--dark-color);
+    color: var(--light-color);
+    padding: 18px 35px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.4s ease;
+}
+
+.btn-primary:hover {
+    background: var(--primary-color);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 94, 20, 0.3);
+}
+
+/* --- Features Section --- */
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    padding-bottom: 80px;
+}
+
+.feature-card {
+    background: var(--light-color);
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-15px);
+    border: 1px solid var(--primary-color);
+}
+
+.feature-card i {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+/* --- Footer Chuyên Nghiệp --- */
+.footer {
+    background: var(--dark-color);
+    color: var(--light-color);
+    padding: 80px 0 30px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer h3 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.footer ul { list-style: none; padding: 0; }
+.footer ul li { margin-bottom: 10px; }
+
+.footer a { color: #ccc; text-decoration: none; transition: 0.3s; }
+.footer a:hover { color: var(--primary-color); }
+
+.social-icons a {
+    display: inline-block;
+    background: #333;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-right: 5px;
+    font-size: 0.8rem;
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* =================================
+   VIEFOOD - LOTUS SECTION
+================================= */
+
+.about-home {
+    padding: 90px 20px;
+    background: linear-gradient(
+        135deg,
+        #f4f8ee,
+        #fffaf2,
+        #fceef1
+    );
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   VIEFOOD - LOTUS VIETNAMESE FOOD SECTION
+========================================= */
+
+.about-home {
+    position: relative;
+    overflow: hidden;
+    padding: 90px 25px 75px;
+    background:
+        linear-gradient(
+            135deg,
+            #fffaf3 0%,
+            #fff4e9 50%,
+            #fffaf5 100%
+        );
+    border-top: 3px solid #ff5e14;
+    border-bottom: 3px solid #ff5e14;
+}
+
+/* Ánh sáng trang trí nền */
+
+.about-home::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: rgba(255, 94, 20, 0.06);
+    border-radius: 50%;
+    top: -180px;
+    left: -100px;
+}
+
+.about-home::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 94, 20, 0.05);
+    border-radius: 50%;
+    bottom: -150px;
+    right: -80px;
+}
+
+/* Nội dung chính */
+
+.about-container {
+    max-width: 1150px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+/* Tiêu đề */
+
+.about-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #ff5e14;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.about-tag i {
+    font-size: 22px;
+}
+
+.about-heading h2 {
+    font-size: 42px;
+    line-height: 1.4;
+    font-weight: 700;
+    color: #242424;
+    margin-bottom: 18px;
+}
+
+.about-heading h2 span {
+    display: block;
+    color: #ff5e14;
+}
+
+/* Đường trang trí */
+
+.about-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0 30px;
+    color: #ff5e14;
+    font-size: 20px;
+}
+
+.about-divider span {
+    width: 65px;
+    height: 2px;
+    background: #ffb27e;
+}
+
+/* Đoạn giới thiệu */
+
+.about-description {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-description p {
+    color: #626262;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+/* Bốn điểm nổi bật */
+
+.about-highlights {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.highlight-item {
+    padding: 25px 15px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid #ffe0c9;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.highlight-item:hover {
+    transform: translateY(-9px);
+    background: #fff;
+    border-color: #ff5e14;
+    box-shadow: 0 12px 28px rgba(255, 94, 20, 0.12);
+}
+
+/* Biểu tượng */
+
+.highlight-icon {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff0e5;
+    border-radius: 50%;
+    color: #ff5e14;
+    font-size: 30px;
+    transition: 0.3s ease;
+}
+
+.highlight-item:hover .highlight-icon {
+    background: #ff5e14;
+    color: white;
+}
+
+.highlight-item h3 {
+    font-size: 17px;
+    color: #292929;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.highlight-item p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Nút thực đơn */
+
+.about-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 38px;
+    padding: 16px 32px;
+    background: #ff5e14;
+    color: white;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(255, 94, 20, 0.2);
+    transition: all 0.3s ease;
+}
+
+.about-button:hover {
+    background: #e94c08;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(255, 94, 20, 0.3);
+}
+
+/* Slogan cuối */
+
+.about-slogan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    margin-top: 35px;
+    color: #d85b20;
+    font-size: 17px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.about-slogan i {
+    color: #e28ba0;
+    font-size: 19px;
+}
+
+/* =========================================
+   LÁ SEN VÀ HOA SEN TRANG TRÍ
+========================================= */
+
+.lotus-decoration {
+    position: absolute;
+    z-index: 1;
+    width: 210px;
+    height: 300px;
+    pointer-events: none;
+    opacity: 0.9;
+}
+
+.lotus-left {
+    left: 0;
+    top: 15px;
+}
+
+.lotus-right {
+    right: 0;
+    bottom: 0;
+    transform: scaleX(-1);
+}
+
+/* Lá sen */
+
+.lotus-decoration .leaf-one {
+    position: absolute;
+    top: 65px;
+    left: 20px;
+    color: #638c43;
+    font-size: 100px;
+    transform: rotate(-35deg);
+}
+
+.lotus-decoration .leaf-two {
+    position: absolute;
+    top: 150px;
+    left: 65px;
+    color: #8eaa55;
+    font-size: 75px;
+    transform: rotate(35deg);
+}
+
+/* Hoa sen */
+
+.lotus-decoration .lotus-flower {
+    position: absolute;
+    top: 15px;
+    left: 95px;
+    color: #ed9aaa;
+    font-size: 55px;
+    filter: drop-shadow(0 5px 5px rgba(200, 100, 120, 0.15));
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 992px) {
+    .about-highlights {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lotus-decoration {
+        opacity: 0.35;
+    }
+
+    .about-heading h2 {
+        font-size: 34px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+    .about-home {
+        padding: 65px 18px;
+    }
+
+    .about-heading h2 {
+        font-size: 27px;
+    }
+
+    .about-tag {
+        font-size: 11px;
+    }
+
+    .about-description p {
+        font-size: 14px;
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .highlight-item {
+        padding: 20px 10px;
+    }
+
+    .highlight-item h3 {
+        font-size: 14px;
+    }
+
+    .highlight-item p {
+        font-size: 12px;
+    }
+
+    .highlight-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 24px;
+    }
+
+    .lotus-decoration {
+        opacity: 0.2;
+        transform: scale(0.65);
+    }
+
+    .lotus-right {
+        transform: scaleX(-1) scale(0.65);
+    }
+
+    .about-button {
+        padding: 14px 23px;
+        font-size: 13px;
+    }
+
+    .about-slogan {
+        font-size: 13px;
+        gap: 7px;
+    }
+}

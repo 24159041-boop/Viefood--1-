@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - VieFood</title>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/blog.css">
+    <link rel="stylesheet" href="css/css\css/footer.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar-container"></div>
+
+<!-- BANNER BLOG - HIỂN THỊ ĐẦU TRANG -->
+<section class="blog-hero page-hero">
+    <div class="container">
+        <h1>
+            Khám phá <span>ẩm thực Việt</span>
+        </h1>
+
+        <p>
+            Hành trình khám phá hương vị, văn hóa và những câu chuyện
+            đặc sắc đằng sau từng món ăn ba miền.
+        </p>
+    </div>
+</section>
+
+<!-- VIEFOOD MAGAZINE -->
+
+<!-- 1. MÓN ĂN NỔI BẬT -->
+<section class="magazine-featured" id="magazineFeatured">
+    <div class="magazine-heading">
+        <span>EDITOR'S CHOICE</span>
+        <h2>Món ngon nổi bật</h2>
+        <p>Mỗi món ăn là một câu chuyện đáng khám phá.</p>
+    </div>
+
+    <div id="featuredFood"></div>
+</section>
+
+<!-- 2. KHÁM PHÁ ẨM THỰC THEO VÙNG -->
+<section class="magazine-regions" id="magazineRegions">
+    <div class="magazine-heading">
+        <span>EXPLORE VIETNAM</span>
+        <h2>Hành trình ẩm thực Việt Nam</h2>
+        <p>Khám phá hương vị đặc trưng của bốn vùng miền.</p>
+    </div>
+
+    <div class="region-map">
+        <div class="region-map-intro">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Chọn vùng miền bạn muốn khám phá</span>
+        </div>
+
+        <div class="region-map-grid">
+            <button class="magazine-region-btn" data-region="mien-bac">
+                <i class="fa-solid fa-mountain-sun"></i>
+                <strong>MIỀN BẮC</strong>
+                <small>Hương vị truyền thống</small>
+            </button>
+
+            <button class="magazine-region-btn" data-region="mien-trung">
+                <i class="fa-solid fa-water"></i>
+                <strong>MIỀN TRUNG</strong>
+                <small>Đậm đà và tinh tế</small>
+            </button>
+
+            <button class="magazine-region-btn" data-region="tay-nguyen">
+                <i class="fa-solid fa-tree"></i>
+                <strong>TÂY NGUYÊN</strong>
+                <small>Hương vị núi rừng</small>
+            </button>
+
+            <button class="magazine-region-btn" data-region="mien-nam">
+                <i class="fa-solid fa-leaf"></i>
+                <strong>MIỀN NAM</strong>
+                <small>Ngọt ngào miền sông nước</small>
+            </button>
+        </div>
+
+        <button class="region-reset-btn" id="resetRegion">
+            Khám phá tất cả vùng miền
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+</section>
+
+<!-- 3. CÂU CHUYỆN ẨM THỰC -->
+<section class="magazine-stories" id="magazineStories">
+    <div class="magazine-heading">
+        <span>FOOD & CULTURE</span>
+        <h2>Chuyện kể sau mỗi món ăn</h2>
+        <p>Không chỉ là món ăn, đó còn là văn hóa và ký ức.</p>
+    </div>
+
+    <div class="story-grid" id="storyGrid"></div>
+</section>
+
+<!-- 4. GÓC BÍ QUYẾT NHÀ BẾP -->
+<section class="magazine-tips" id="magazineTips">
+    <div class="magazine-heading">
+        <span>KITCHEN KNOW-HOW</span>
+        <h2>Bí quyết bếp Việt</h2>
+        <p>Những mẹo nhỏ giúp món ăn ngon và tròn vị hơn.</p>
+    </div>
+
+    <div class="tips-grid" id="tipsGrid"></div>
+</section>
+
+    <!-- KHU VỰC BLOG -->
+    <section class="blog-main container">
+
+        <div class="blog-heading">
+
+            <span class="blog-subtitle">GÓC ẨM THỰC VIEFOOD</span>
+
+            <h2>Câu chuyện ẩm thực Việt Nam</h2>
+
+            <p>
+                Mỗi món ăn là một câu chuyện về văn hóa,
+                con người và vùng đất Việt Nam.
+            </p>
+
+        </div>
+
+        <!-- TÌM KIẾM -->
+        <div class="blog-search">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="blogSearch"
+                placeholder="Tìm kiếm món ăn, vùng miền..."
+            >
+
+        </div>
+
+        <!-- BỘ LỌC VÙNG MIỀN -->
+        <div class="blog-filters">
+
+            <button
+                type="button"
+                class="blog-filter-btn active"
+                data-region="all"
+            >
+                Tất cả
+            </button>
+
+            <button
+                type="button"
+                class="blog-filter-btn"
+                data-region="mien-bac"
+            >
+                Miền Bắc
+            </button>
+
+            <button
+                type="button"
+                class="blog-filter-btn"
+                data-region="mien-trung"
+            >
+                Miền Trung
+            </button>
+
+            <button
+                type="button"
+                class="blog-filter-btn"
+                data-region="tay-nguyen"
+            >
+                Tây Nguyên
+            </button>
+
+            <button
+                type="button"
+                class="blog-filter-btn"
+                data-region="mien-nam"
+            >
+                Miền Nam
+            </button>
+
+        </div>
+
+        <!-- DANH SÁCH BÀI VIẾT -->
+        <div class="blog-grid" id="blogGrid">
+
+            <!-- JavaScript sẽ hiển thị 40 món ăn tại đây -->
+
+        </div>
+
+        <!-- THÔNG BÁO KHÔNG CÓ KẾT QUẢ -->
+        <div class="blog-empty" id="blogEmpty" hidden>
+
+            <h3>Không tìm thấy bài viết</h3>
+
+            <p>
+                Hãy thử tìm kiếm bằng tên món ăn hoặc vùng miền khác.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CỬA SỔ CHI TIẾT BÀI VIẾT -->
+    <div id="blogModal" class="blog-modal">
+
+        <div class="blog-modal-content">
+
+            <button
+                type="button"
+                id="closeModal"
+                class="blog-close-btn"
+                aria-label="Đóng bài viết"
+            >
+                &times;
+            </button>
+
+            <div id="blogModalBody">
+
+                <h2 id="modalTitle"></h2>
+
+                <div id="modalText"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div id="footer-container"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+    <script src="js/blog.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh toán - VIEFOOD</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/hero.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div id="navbar-container"></div>
+
+    <section class="checkout-hero page-hero">
+        <div class="container">
+            <h1>Thanh toán</h1>
+            <p>Kiểm tra đơn hàng, chọn thanh toán riêng hoặc thanh toán chung.</p>
+        </div>
+    </section>
+
+    <main class="container checkout-page">
+
+        <section class="checkout-box">
+            <h2>Thông tin đơn hàng</h2>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Thành viên</th>
+                            <th>Món ăn</th>
+                            <th>SL</th>
+                            <th>Thành tiền</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="checkoutTableBody"></tbody>
+                </table>
+            </div>
+
+           <div class="checkout-summary">
+               <p>Tạm tính: <span id="subTotal">0đ</span></p>
+               <p>Phí giao hàng: <span id="shippingFee">15.000đ</span></p>
+               <p>Giảm bằng điểm: <span id="pointDiscount">0đ</span></p>
+               <p class="total-line">Tổng thanh toán: <span id="finalTotal">0đ</span></p>
+         </div>
+
+         <div class="point-redeem-box">
+         <h2>Đổi điểm tích lũy</h2>
+
+         <p id="pointInfo">
+            Đăng nhập để sử dụng điểm tích lũy.
+        </p>
+
+        <div class="point-redeem-row">
+          <input
+            type="number"
+            id="usePoints"
+            min="0"
+            placeholder="Nhập số điểm muốn đổi">
+
+          <button type="button" id="applyPointsBtn">
+             Áp dụng
+          </button>
+         </div>
+
+         <small id="pointRedeemError"></small>
+
+         <p class="point-rule">
+          Quy đổi: <b>100 điểm = 1.000đ</b>
+         </p>
+        </div>
+
+            <div class="bill-mode-box">
+                <h2>Hình thức thanh toán đơn nhóm</h2>
+
+                <label>
+                    <input type="radio" name="billMode" value="common" checked>
+                    Thanh toán chung
+                </label>
+
+                <label>
+                    <input type="radio" name="billMode" value="separate">
+                    Thanh toán riêng từng người
+                </label>
+            </div>
+
+            <div class="bill-split-box">
+                <h2 id="billTitle">Thanh toán chung</h2>
+                <p class="bill-note" id="billNote">
+                    Một người thanh toán toàn bộ đơn hàng.
+                </p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Người thanh toán</th>
+                            <th>Tiền món</th>
+                            <th>Phí ship</th>
+                            <th>Cần trả</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="billSplitBody"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="checkout-box">
+            <h2>Thông tin giao hàng</h2>
+
+            <form id="checkoutForm">
+                <div class="form-group">
+                    <label for="customerName">Họ và tên</label>
+                    <input type="text" id="customerName" placeholder="Nhập họ tên">
+                    <small id="customerNameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">Số điện thoại</label>
+                    <input type="text" id="customerPhone" placeholder="Ví dụ: 0901234567">
+                    <small id="customerPhoneError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerAddress">Địa chỉ giao hàng</label>
+                    <textarea id="customerAddress" placeholder="Nhập địa chỉ giao hàng"></textarea>
+                    <small id="customerAddressError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Phương thức thanh toán</label>
+
+                    <div class="payment-options">
+                        <label>
+                            <input type="radio" name="payment" value="cash" checked>
+                            Thanh toán khi nhận hàng
+                        </label>
+
+                        <label>
+                            <input type="radio" name="payment" value="card">
+                            Thẻ ngân hàng
+                        </label>
+                    </div>
+                </div>
+
+                <div id="cardInfo" class="card-info">
+                    <div class="form-group">
+                        <label for="cardNumber">Số thẻ</label>
+                        <input type="text" id="cardNumber" placeholder="16 chữ số">
+                        <small id="cardNumberError"></small>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cardMonth">Tháng hết hạn</label>
+                            <select id="cardMonth">
+                                <option value="">Tháng</option>
+                                <option value="1">01</option>
+                                <option value="2">02</option>
+                                <option value="3">03</option>
+                                <option value="4">04</option>
+                                <option value="5">05</option>
+                                <option value="6">06</option>
+                                <option value="7">07</option>
+                                <option value="8">08</option>
+                                <option value="9">09</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                            </select>
+                            <small id="cardMonthError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cardYear">Năm hết hạn</label>
+                            <select id="cardYear">
+                                <option value="">Năm</option>
+                                <option value="2026">2026</option>
+                                <option value="2027">2027</option>
+                                <option value="2028">2028</option>
+                                <option value="2029">2029</option>
+                                <option value="2030">2030</option>
+                            </select>
+                            <small id="cardYearError"></small>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-pay">Xác nhận thanh toán</button>
+            </form>
+        </section>
+
+    </main>
+    <div id="footer-container"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="js/main.js"></script>
+<script src="js/checkout.js"></script>
+
+</body>
+</html>
