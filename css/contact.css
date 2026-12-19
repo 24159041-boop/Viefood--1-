@@ -205,7 +205,7 @@
     padding:0;
 }
 
-.navbar a{
+.navbar .nav-links a{
     text-decoration:none;
 }
 .success-modal{
@@ -543,9 +543,8 @@ body.dark-mode footer{
     transition:.3s;
     position:relative;
 }
-
-.navbar a:hover{
-    color:#ff6b35;
+.navbar .nav-links a:hover {
+    color: #ff6b35;
 }
 .contact-banner {
     background: linear-gradient(135deg, #ff6b35, #ff9f43);
@@ -1092,9 +1091,13 @@ body.dark-mode footer{
     transition:.3s;
     position:relative;
 }
+.navbar .nav-links a {
+    display: inline-block;
+    white-space: nowrap;
+}
 
-.navbar a:hover{
-    color:#ff6b35;
+.navbar .nav-links a:hover {
+    color: #ff6b35;
 }
 .contact-banner {
     background: linear-gradient(135deg, #ff6b35, #ff9f43);
@@ -2233,12 +2236,12 @@ body.dark-mode footer{
 .faq-item:hover{
     transform:translateX(8px);
 }
-body.dark-mode .navbar a{
-    color:white;
+body.dark-mode .navbar .nav-links a {
+    color: white;
 }
 
-body.dark-mode .navbar a:hover{
-    color:#ff9f43;
+body.dark-mode .navbar .nav-links a:hover {
+    color: #ff9f43;
 }
 .stat-card{
     background:white;
@@ -2330,4 +2333,63 @@ body.dark-mode .navbar a:hover{
 
 .faq-item:hover{
     transform:translateX(8px);
+}
+/* =====================================
+   FIX AUTH BUTTON - CONTACT PAGE
+===================================== */
+
+.navbar .auth-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+/* NÚT ĐĂNG NHẬP */
+.navbar .auth-area a.auth-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ff5e14 !important;
+    background: #ffffff;
+
+    border: 1px solid #ff5e14;
+    border-radius: 30px;
+
+    padding: 12px 22px;
+
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* NÚT ĐĂNG KÝ */
+.navbar .auth-area a.auth-register {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff !important;
+    background: #ff5e14;
+
+    border: 1px solid #ff5e14;
+    border-radius: 30px;
+
+    padding: 12px 22px;
+
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* HIỆU ỨNG HOVER */
+.navbar .auth-area a.auth-link:hover {
+    color: #ffffff !important;
+    background: #ff5e14;
+}
+
+.navbar .auth-area a.auth-register:hover {
+    color: #ff5e14 !important;
+    background: #ffffff;
 }

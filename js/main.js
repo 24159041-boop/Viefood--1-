@@ -36,11 +36,80 @@ function loadNavbar() {
         })
         .then(function (data) {
 
-            navbarContainer.innerHTML = data;
+        navbarContainer.innerHTML = data;
 
-            createThemeButton();
+updateAuthArea(); // Cập nhật tên người dùng
+createThemeButton();
 
-            setActiveNavLink();
+setActiveNavLink();
+
+/* ==================================================
+   HIỂN THỊ TÀI KHOẢN ĐÃ ĐĂNG NHẬP
+================================================== */
+
+function updateAuthArea() {
+
+    var authArea = document.getElementById("authArea");
+
+    if (!authArea) {
+        return;
+    }
+
+    // Lấy email người dùng đang đăng nhập
+    var currentEmail = localStorage.getItem("viefood_current_user");
+
+    // Chưa đăng nhập: giữ hai nút mặc định
+    if (!currentEmail) {
+        authArea.innerHTML = `
+            <a href="login.html" class="auth-link">Đăng nhập</a>
+            <a href="register.html" class="auth-register">Đăng ký</a>
+        `;
+        return;
+    }
+
+    // Lấy danh sách tài khoản đã đăng ký
+    var users = JSON.parse(localStorage.getItem("viefood_users")) || [];
+
+    // Tìm tài khoản hiện tại bằng email
+    var currentUser = users.find(function(user) {
+        return user.email === currentEmail;
+    });
+
+    // Nếu không tìm thấy tài khoản
+    if (!currentUser) {
+        localStorage.removeItem("viefood_current_user");
+
+        authArea.innerHTML = `
+            <a href="login.html" class="auth-link">Đăng nhập</a>
+            <a href="register.html" class="auth-register">Đăng ký</a>
+        `;
+        return;
+    }
+
+    // Hiển thị tên người dùng
+    authArea.innerHTML = `
+        <span class="user-welcome">
+            Xin chào, ${currentUser.fullname}
+        </span>
+
+        <button type="button" class="auth-logout" id="logoutBtn">
+            Đăng xuất
+        </button>
+    `;
+
+    // Xử lý đăng xuất
+    var logoutBtn = document.getElementById("logoutBtn");
+
+    logoutBtn.addEventListener("click", function() {
+
+        localStorage.removeItem("viefood_current_user");
+
+        window.location.href = "index.html";
+
+    });
+
+}
+
 
         })
         .catch(function (error) {

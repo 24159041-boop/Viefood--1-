@@ -1429,3 +1429,255 @@ body.dark-mode .footer {
 .auth-register:hover {
     background: #e64d0b;
 }
+
+/* =========================================
+   VIEFOOD - FIX NAVBAR KHONG BI CHONG CHU
+   Chi sua bo cuc, giu nguyen chuc nang
+========================================= */
+
+/* 1. Khung Navbar */
+header.navbar .nav-content,
+.navbar-wrapper .navbar {
+    width: calc(100% - 40px) !important;
+    max-width: 1480px !important;
+    min-height: 76px !important;
+    height: auto !important;
+
+    margin: 0 auto !important;
+    padding: 10px 28px !important;
+
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) auto !important;
+    align-items: center !important;
+    column-gap: 20px !important;
+
+    overflow: visible !important;
+    box-sizing: border-box !important;
+}
+
+/* 2. Logo VIEFOOD */
+header.navbar .logo,
+.navbar-wrapper .logo {
+    position: relative !important;
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+}
+
+header.navbar .logo h2,
+.navbar-wrapper .logo h2 {
+    margin: 0 !important;
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+}
+
+/* 3. Khu vực menu */
+header.navbar .nav-content nav,
+.navbar-wrapper .navbar nav {
+    width: 100% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+}
+
+/* 4. Các mục điều hướng */
+header.navbar .nav-links,
+.navbar-wrapper .nav-links {
+    width: 100% !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: clamp(6px, 1vw, 16px) !important;
+    flex-wrap: nowrap !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+header.navbar .nav-links li,
+.navbar-wrapper .nav-links li {
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    white-space: nowrap !important;
+}
+
+header.navbar .nav-links a,
+.navbar-wrapper .nav-links a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 8px clamp(3px, 0.55vw, 9px) !important;
+
+    font-size: clamp(12px, 0.95vw, 15px) !important;
+    line-height: 1.3 !important;
+    white-space: nowrap !important;
+}
+
+/* 5. Khu vực đăng nhập, đăng ký */
+header.navbar .auth-area,
+.navbar-wrapper .auth-area {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+
+    gap: 8px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+
+    flex-wrap: nowrap !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+}
+
+/* 6. Các nút tài khoản */
+header.navbar .auth-area > *,
+.navbar-wrapper .auth-area > * {
+    flex-shrink: 0 !important;
+}
+
+/* 7. Nút đổi giao diện */
+header.navbar #themeToggle,
+.navbar-wrapper #themeToggle {
+    position: static !important;
+    flex-shrink: 0 !important;
+}
+
+/* 8. Laptop có chiều rộng nhỏ */
+@media screen and (max-width: 1200px) {
+    header.navbar .nav-content,
+    .navbar-wrapper .navbar {
+        grid-template-columns: auto 1fr !important;
+        row-gap: 10px !important;
+        padding: 14px 20px !important;
+    }
+
+    header.navbar .nav-content nav,
+    .navbar-wrapper .navbar nav {
+        grid-column: 1 / -1 !important;
+        grid-row: 2 !important;
+    }
+
+    header.navbar .auth-area,
+    .navbar-wrapper .auth-area {
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+    }
+
+    header.navbar .nav-links,
+    .navbar-wrapper .nav-links {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+}
+
+/* 9. Điện thoại */
+@media screen and (max-width: 600px) {
+    header.navbar .nav-content,
+    .navbar-wrapper .navbar {
+        width: calc(100% - 20px) !important;
+        grid-template-columns: 1fr !important;
+        padding: 15px !important;
+        border-radius: 24px !important;
+    }
+
+    header.navbar .nav-content nav,
+    .navbar-wrapper .navbar nav,
+    header.navbar .auth-area,
+    .navbar-wrapper .auth-area {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+        justify-content: center !important;
+    }
+
+    header.navbar .nav-links,
+    .navbar-wrapper .nav-links {
+        flex-wrap: wrap !important;
+    }
+}
+
+/* =========================================
+   VIEFOOD - GIU NAVBAR CO DINH GIUA CAC TRANG
+========================================= */
+
+html {
+    scrollbar-gutter: stable;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   VIEFOOD - FIX ĐỒNG BỘ VỊ TRÍ NAVBAR
+   Áp dụng thống nhất tất cả các trang
+========================================= */
+
+.navbar-wrapper {
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 8px 10px !important;
+}
+
+.navbar-wrapper .navbar {
+    width: calc(100% - 20px) !important;
+    max-width: 1320px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+}
+
+header.navbar {
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 8px 10px !important;
+    box-sizing: border-box !important;
+}
+
+header.navbar .nav-content {
+    width: calc(100% - 20px) !important;
+    max-width: 1320px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+}
+
+/* Đồng bộ chiều rộng nội dung */
+body {
+    width: 100% !important;
+    margin: 0 !important;
+    overflow-x: hidden !important;
+}
+/* =========================================
+   TÀI KHOẢN ĐÃ ĐĂNG NHẬP
+========================================= */
+
+.auth-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-welcome {
+    color: #ff5e14;
+    font-weight: 700;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+.auth-area .auth-logout {
+    background: #ff5e14;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 11px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-area .auth-logout:hover {
+    background: #e94e0b;
+    transform: translateY(-2px);
+}
